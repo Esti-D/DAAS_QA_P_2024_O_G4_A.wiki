@@ -1,5 +1,5 @@
 
-| Nombre medida 1      | Lenguaje de programación sobre los que trabajan |
+| Nombre medida 1      | Lenguaje de programación soportado |
 |----------------------|--------------------------|
 | Propósito            | Averiguar el número de lenguajes admitidos |
 | Método de aplicación | Determinar el número de lenguajes admitidos |
