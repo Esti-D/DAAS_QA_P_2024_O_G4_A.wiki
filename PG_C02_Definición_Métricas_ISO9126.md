@@ -103,7 +103,7 @@
 | Propósito            | Averiguar si la herramienta ofrece la posibilidad de gestión de revisiones |
 | Método de aplicación | Determinar si la herramienta permite la revisión de las alertas |
 | Medición fórmula     | Sí o NO                  |
-| Interpretación       | Sí: mide la deuda; No: No mide la deuda |
+| Interpretación       | Sí: permite las revisiones; No: No las permite |
 | Tipo escala          | Nominal                  |
 | Tipo medida          | Verdadero o Falso        |
 | Fuente de medición   | Documentación de la herramienta |
