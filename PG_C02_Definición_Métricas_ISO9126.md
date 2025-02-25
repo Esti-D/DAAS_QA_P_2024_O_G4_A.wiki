@@ -8,23 +8,21 @@
 | Tipo escala          | Absoluta                        |
 | Tipo medida          | NL = Count                      |
 | Fuente de medición   | Documentación de la herramienta |
-
-
 | Nombre medida 2      | Integración con repositorios de gestión de proyectos |
 |----------------------|--------------------------|
 | Propósito            | Averiguar el número de tipos de repositorios con los que se puede integrar |
 | Método de aplicación | Determinar el número de tipos de repositorios admitidos |
-| Medición fórmula     | NT = Número de Tipos de respositorios |
+| Medición fórmula     | NT = Número de Tipos de repositorios |
 | Interpretación       | NT > 0 (Cuantos más, mejor) |
 | Tipo escala          | Absoluta                 |
 | Tipo medida          | NT = Count               |
 | Fuente de medición   | Documentación de la herramienta |
 
 
-| Nombre medida 3      | Tipo de Herramiento (On-premise o Cloud-based) |
+| Nombre medida 3      | Tipo de Herramienta (On-premise o Cloud-based) |
 |----------------------|--------------------------|
 | Propósito            | Averiguar si requiere instalación o es accesible en la nube |
-| Método de aplicación | Determinar si se debe instalar o es acccesible desde la nube |
+| Método de aplicación | Determinar si se debe instalar o es accesible desde la nube |
 | Medición fórmula     | Desktop / Cloud / ambas  |
 | Interpretación       | Mejor opción si ofrece ambas posibilidades |
 | Tipo escala          | Nominal                  |
@@ -35,7 +33,7 @@
 | Nombre medida 4      | Número de métricas calculadas |
 |----------------------|--------------------------|
 | Propósito            | Averiguar cuántas métricas diferentes de calidad del código ofrece la herramienta |
-| Método de aplicación | Determinar el número de métricas de los que dispone |
+| Método de aplicación | Determinar el número de métricas de las que dispone |
 | Medición fórmula     | NM = Número de métricas ofrecidas |
 | Interpretación       | NM > 0 (Cuantas más, mejor) |
 | Tipo escala          | Absoluta                 |
@@ -46,7 +44,7 @@
 | Nombre medida 5      | Evaluación de calidad    |
 |----------------------|--------------------------|
 | Propósito            | Averiguar cuántas de las características definidas en la ISO 25000 son contempladas |
-| Método de aplicación | Determinar el número las características que la herramienta contemplada |
+| Método de aplicación | Determinar el número las características que la herramienta contempla |
 | Medición fórmula     | NC = Número de características |
 | Interpretación       | NC > 0 (Cuantas más, mejor) |
 | Tipo escala          | Absoluta                 |
@@ -112,7 +110,7 @@
 | Nombre medida 11     | Tipo de licencia         |
 |----------------------|--------------------------|
 | Propósito            | Averiguar el tipo de licencia que tiene la herramienta |
-| Método de aplicación | Determinar qué tipo de licencia tiene la herramineta |
+| Método de aplicación | Determinar qué tipo de licencia tiene la herramienta |
 | Medición fórmula     | Gratuita / de Pago / limitada |
 | Interpretación       | Mejor opción si es gratuita |
 | Tipo escala          | Nominal                  |
