@@ -8,6 +8,7 @@
 | Tipo escala          | Absoluta                        |
 | Tipo medida          | NL = Count                      |
 | Fuente de medición   | Documentación de la herramienta |
+
 | Nombre medida 2      | Integración con repositorios de gestión de proyectos |
 |----------------------|--------------------------|
 | Propósito            | Averiguar el número de tipos de repositorios con los que se puede integrar |
