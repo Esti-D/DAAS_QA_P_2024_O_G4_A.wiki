@@ -1,11 +1,11 @@
 ### Evidencias SonarQube:
-1. Número de Lenguajes: 36: https://www.sonarsource.com/lp/knowledge/languages/
-2. Integración con repositorios : https://docs.sonarsource.com/sonarqube-cloud/advanced-setup/monorepo-support/
+1. Número de Lenguajes: 36 - https://www.sonarsource.com/lp/knowledge/languages/
+2. Integración con repositorios: 5 - https://docs.sonarsource.com/sonarqube-cloud/advanced-setup/monorepo-support/
 3. Tipos de herramienta:
 
 ![Tipo de Herramienta](https://github.com/user-attachments/assets/49aa3b71-0d13-4516-9352-27150945f94c)
 
-4. Número de Métricas: 9 https://docs.sonarsource.com/sonarqube-cloud/digging-deeper/metric-definitions/
+4. Número de Métricas: 9 - https://docs.sonarsource.com/sonarqube-cloud/digging-deeper/metric-definitions/
 5. Evaluación de calidad:
 * Seguridad: https://sonarcloud.io/component_measures?metric=Security&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
 * Fiabilidad: https://sonarcloud.io/component_measures?metric=Reliability&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
@@ -15,7 +15,7 @@
 * Complejidad cilomática: https://sonarcloud.io/component_measures?metric=complexity&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
 * Complejidad cognitiva: https://sonarcloud.io/component_measures?metric=cognitive_complexity&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
 * Adaptabilidad: https://sonarcloud.io/project/issues?cleanCodeAttributeCategories=ADAPTABLE&issueStatuses=OPEN%2CCONFIRMED&id=io.goobi.workflow.plugin%3Aplugin-step-migrate-visual-library-to-goobi
-6. Configuración de reglas: SI https://sonarcloud.io/organizations/ahmadmarpas/quality_profiles/show?name=Perfil+DASS&language=java
+6. Configuración de reglas: SI - https://sonarcloud.io/organizations/ahmadmarpas/quality_profiles/show?name=Perfil+DASS&language=java
 7. Exportación de resultados: https://community.sonarsource.com/t/how-to-export-the-sonarqube-analysis-report-to-pdf-or-excel-file/12894
 8. Indicadores gráficos: https://sonarcloud.io/organizations/ahmadmarpas/projects?sort=size
 9. Análisis de deuda técnica: https://sonarcloud.io/component_measures?metric=new_sqale_debt_ratio&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
