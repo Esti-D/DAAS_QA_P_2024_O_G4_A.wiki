@@ -15,6 +15,7 @@ Aspectos que destaco del SonarQube:
 - Permite definir un perfil de calidad (Quality profile) a través del cual, el usuario puede establecer qué reglas son las que se van a utilizar para analizar el código.
 - Ofrece de un primer vistazo la situación global del proyecto en cuanto a los diferentes características analizadas (grado de seguridad, grado de mantenibilidad, grado de fiabilidad, cobertura, duplicidad, etc.).
 - Posibilidad de visualizar gráficamente la evolución de las diferentes indicadores como cobertura, duplicidad y número de alertas.
+
 Es por todo ello que la flexibilidad y versatilidad que ofrece SonarQube, gracias a sus múltiples opciones, la convierten en una herramienta muy útil e idónea para una amplia variedad de proyectos y para cualquier tipo de usuario.
 
 
