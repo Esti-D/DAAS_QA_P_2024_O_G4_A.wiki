@@ -3,13 +3,13 @@ Tras haber probado el SonarQube para analizar el proyecto Poolobject e inspeccio
 Una característica importante que destaco es que permite la instalación en nuestra infraestructura de desarrollo para no depender de conexión a internet para realizar el análisis de código.
 Aspectos que destaco del SonarQube:
 - Permite definir umbrales, tanto para el nuevo código analizado como para la totalidad del código del proyecto, para determinar si nuestro código debe ser "admitido" antes de poner el proyecto en producción, como son:
-* el porcentaje de cobertura, 
-* el porcentaje de líneas duplicadas,
-* el número correspondiente a las diferentes alertas (bloqueante, crítica, major, minor o info),
-* la deuda técnica (indicando el tiempo máximo aceptable),
-* el rating de mantenibilidad,
-* el rating de fiabilidad,
-* el rating de seguridad,
+> * el porcentaje de cobertura, 
+> * el porcentaje de líneas duplicadas,
+> * el número correspondiente a las diferentes alertas (bloqueante, crítica, major, minor o info),
+> * la deuda técnica (indicando el tiempo máximo aceptable),
+> * el rating de mantenibilidad,
+> * el rating de fiabilidad,
+> * el rating de seguridad,
 - Permite modificar o adaptar las diferentes reglas que tiene, pudiendo etiquetarlas (por ejemplo, code smell, unused, error-handling y así hasta 100 posibles etiquetas).
 - Revisión de alertas: una vez detectadas las alertas, éstas se pueden aceptar y asignar para solucionaras, se pueden marcar como falso positivo
 - Permite definir un perfil de calidad (Quality profile) a través del cual, el usuario puede establecer qué reglas son las que se van a utilizar para analizar el código.
