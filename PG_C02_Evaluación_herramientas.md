@@ -5,11 +5,11 @@
 | Tipo de herramienta	             |        | [Cloud](https://hub.codebeat.co/docs/teams-api)	     |		[Cloud](https://developer.codeclimate.com/#overview)       |	[Ambas](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
 | Número de métricas calculadas	     |        | [4](https://hub.codebeat.co/docs/namespace-level-metrics)	     |		        |	 [15](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
 | Evaluación de calidad	             |        | [1](https://hub.codebeat.co/docs/software-quality-metrics)	     |		        |	  [4](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
-| Configuración de reglas	         |        | [SI](https://hub.codebeat.co/docs/metrics-customization)       |		        |	 [SI](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
-| Exportación de resultados	         |        | 0 	     |		        |	  [2](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
-| Indicadores gráficos   	         |        | [4](https://hub.codebeat.co/docs/reading-a-report)	     |		        |	  [8](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
-| Análisis de deuda técnica	         |        | NO	     |		        |	 [SI](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
-| Gestión de revisiones	             |        | NO     |		        |	 [SI](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
-| Tipo de licencia       	         |        | [Limitada](https://hub.codebeat.co/docs/free-vs-paid-account)     |		        | [Limitada](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
+| Configuración de reglas	         |        | [SI](https://hub.codebeat.co/docs/metrics-customization)       |		[SI](https://docs.codeclimate.com/docs/advanced-configuration)        |	 [SI](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
+| Exportación de resultados	         |        | 0 	     |		0        |	  [2](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
+| Indicadores gráficos   	         |        | [4](https://hub.codebeat.co/docs/reading-a-report)	     |		[4](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias-Code-Climate)        |	  [8](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
+| Análisis de deuda técnica	         |        | NO	     |		 [SI](https://docs.codeclimate.com/docs/maintainability)       |	 [SI](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
+| Gestión de revisiones	             |        | NO     |		[SI](https://docs.codeclimate.com/docs/github-pull-requests)        |	 [SI](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
+| Tipo de licencia       	         |        | [Limitada](https://hub.codebeat.co/docs/free-vs-paid-account)     |		[Limitada](https://codeclimate.com/quality/pricing)        | [Limitada](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/Evidencias)    |
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
