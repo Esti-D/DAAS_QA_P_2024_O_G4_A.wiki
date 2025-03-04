@@ -9,12 +9,12 @@
 5. Evaluación de calidad:
 * [Seguridad](https://sonarcloud.io/component_measures?metric=Security&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
 * [Fiabilidad](https://sonarcloud.io/component_measures?metric=Reliability&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
-* Mantenibilidad: https://sonarcloud.io/component_measures?metric=Maintainability&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
-* Cobertura: https://sonarcloud.io/component_measures?metric=Coverage&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
-* Duplicidad: https://sonarcloud.io/component_measures?metric=Duplications&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
-* Complejidad cilomática: https://sonarcloud.io/component_measures?metric=complexity&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
-* Complejidad cognitiva: https://sonarcloud.io/component_measures?metric=cognitive_complexity&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
-* Adaptabilidad: https://sonarcloud.io/project/issues?cleanCodeAttributeCategories=ADAPTABLE&issueStatuses=OPEN%2CCONFIRMED&id=io.goobi.workflow.plugin%3Aplugin-step-migrate-visual-library-to-goobi
+* [Mantenibilidad](https://sonarcloud.io/component_measures?metric=Maintainability&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
+* [Cobertura](https://sonarcloud.io/component_measures?metric=Coverage&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
+* [Duplicidad](https://sonarcloud.io/component_measures?metric=Duplications&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
+* [Complejidad ciclomática](https://sonarcloud.io/component_measures?metric=complexity&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
+* [Complejidad cognitiva](https://sonarcloud.io/component_measures?metric=cognitive_complexity&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
+* [Adaptabilidad](https://sonarcloud.io/project/issues?)cleanCodeAttributeCategories=ADAPTABLE&issueStatuses=OPEN%2CCONFIRMED&id=io.goobi.workflow.plugin%3Aplugin-step-migrate-visual-library-to-goobi
 6. Configuración de reglas: SI - https://sonarcloud.io/organizations/ahmadmarpas/quality_profiles/show?name=Perfil+DASS&language=java
 7. Exportación de resultados: https://community.sonarsource.com/t/how-to-export-the-sonarqube-analysis-report-to-pdf-or-excel-file/12894
 8. Indicadores gráficos: https://sonarcloud.io/organizations/ahmadmarpas/projects?sort=size
