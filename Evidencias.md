@@ -7,8 +7,8 @@
 
 4. Número de Métricas: 9 - https://docs.sonarsource.com/sonarqube-cloud/digging-deeper/metric-definitions/
 5. Evaluación de calidad:
-* Seguridad: https://sonarcloud.io/component_measures?metric=Security&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
-* Fiabilidad: https://sonarcloud.io/component_measures?metric=Reliability&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
+* [Seguridad](https://sonarcloud.io/component_measures?metric=Security&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
+* [Fiabilidad](https://sonarcloud.io/component_measures?metric=Reliability&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject)
 * Mantenibilidad: https://sonarcloud.io/component_measures?metric=Maintainability&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
 * Cobertura: https://sonarcloud.io/component_measures?metric=Coverage&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
 * Duplicidad: https://sonarcloud.io/component_measures?metric=Duplications&id=AhmadMarPas_DASS_GRUPO_LAAE_poolobject
