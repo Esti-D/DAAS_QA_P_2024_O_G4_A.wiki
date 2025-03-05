@@ -20,7 +20,15 @@ Es por todo ello que la flexibilidad y versatilidad que ofrece SonarQube, gracia
 
 
 ## Conclusiones Codebeat
+Analisis comparativo de Codebeat VS Resto de herramientas ( [tabla de métricas](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/PG_C02_Evaluaci%C3%B3n_herramientas))
 
+- Con SonarQube sale por **debajo en 9** de las 11 métricas y empata en 2 ("Configuración de reglas" y "Tipo de licencia").
+- Con Code climate sale por **debajo en 4** de las 11 métricas, empata en 5 y **supera en 2** ("Lenguajes de programación" e "Integración repositorios").
+- Con Codacy sale por **debajo en 4** de las 11 métricas y empata en 6 y **supera en 1** ("indicadores gráficos").
+
+Es significativo que no haya una métrica en particular en la que sea superior **Codebeat** sobre todas las demás herramientas y otro punto a destacar es que **Codebeat** no supera en ninguna métrica a SonarQube.
+
+Tal y como indican en la documentación de propia herramienta en el apartado "[Qué nos diferencia](https://hub.codebeat.co/docs/how-is-codebeat-different)", explican _"Nuestro enfoque es único en el sentido de que no le damos demasiada importancia a las puntuaciones y los gráficos, sino que nos centramos en una búsqueda constante de la excelencia"_. Su enfoque es brindar ayuda a los desarrolladores a mejorar, aportando una excelente revisión automatizada de código (según expresan).  No conciben Codebeat como herramienta única sino complementaria a otras.
 
 
 ## Conclusiones Codacy
