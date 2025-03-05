@@ -15,11 +15,14 @@
 3. [Código](https://docs.codeclimate.com/docs/the-code-page)
 4. [Tendencias](https://docs.codeclimate.com/docs/trends)
 
-### Métricas
-Métricas de mantenibilidad (https://docs.codeclimate.com/docs/default-analysis-configuration)
+### Métricas calculadas
+- [Métricas de mantenibilidad](https://docs.codeclimate.com/docs/default-analysis-configuration)
 
 [Plugins](https://docs.codeclimate.com/docs/configuring-your-analysis#section-plugins) con métricas adicionales de seguridad:
 - [Bandit](https://docs.codeclimate.com/docs/bandit)
 - [Node Secrutiry Project](https://docs.codeclimate.com/docs/nodesecurity)
 - [Brakeman OSS](https://docs.codeclimate.com/docs/brakeman)
 - [Bundler-Audit](https://docs.codeclimate.com/docs/bundler-audit)
+
+### Evaluación de calidad
+Desde los mismos links del apartado anterior se puede acceder a las evaluaciones que nos ofrece la herramienta de [mantenibilidad](https://docs.codeclimate.com/docs/default-analysis-configuration)y [seguridad](https://docs.codeclimate.com/docs/configuring-your-analysis#section-plugins).
