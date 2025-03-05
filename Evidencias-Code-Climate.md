@@ -1,8 +1,8 @@
 ### Lenguajes soportados
-[Lenguajes soportados por defecto por Code Climate](https://docs.codeclimate.com/docs/supported-languages-for-maintainability)
-[Plugin de soporte para C y C++](https://docs.codeclimate.com/docs/cppcheck)
-[Plugin de soporte Dart](https://docs.codeclimate.com/docs/dart-code-metrics)
-[Plugin de soporte Elixir](https://docs.codeclimate.com/docs/credo)
+- [Lenguajes soportados por defecto por Code Climate](https://docs.codeclimate.com/docs/supported-languages-for-maintainability)
+- [Plugin de soporte para C y C++](https://docs.codeclimate.com/docs/cppcheck)
+- [Plugin de soporte Dart](https://docs.codeclimate.com/docs/dart-code-metrics)
+- [Plugin de soporte Elixir](https://docs.codeclimate.com/docs/credo)
 
 
 ### Integración con repositorios
