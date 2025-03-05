@@ -11,7 +11,8 @@ Integración con Bitbuckets (https://docs.codeclimate.com/docs/bitbucket#how-to)
 
 ### Métricas
 Métricas de mantenibilidad (https://docs.codeclimate.com/docs/default-analysis-configuration)
-Plugins(https://docs.codeclimate.com/docs/configuring-your-analysis#section-plugins) con métricas adicionales de seguridad:
+
+[Plugins](https://docs.codeclimate.com/docs/configuring-your-analysis#section-plugins) con métricas adicionales de seguridad:
 - Bandit (https://docs.codeclimate.com/docs/bandit)
 - Node Secrutiry Project (https://docs.codeclimate.com/docs/nodesecurity)
 - Brakeman OSS (https://docs.codeclimate.com/docs/brakeman)
