@@ -4,16 +4,16 @@ Integración con github (https://docs.codeclimate.com/docs/getting-started-with-
 Integración con Bitbuckets (https://docs.codeclimate.com/docs/bitbucket#how-to)
 
 ### Indicadores gráficos
-1. Vista global (https://docs.codeclimate.com/docs/overview)
-2. Progreso (https://docs.codeclimate.com/docs/progress)
-3. Código (https://docs.codeclimate.com/docs/the-code-page)
-4. Tendencias (https://docs.codeclimate.com/docs/trends)
+1. [Vista global](https://docs.codeclimate.com/docs/overview)
+2. [Progreso](https://docs.codeclimate.com/docs/progress)
+3. [Código](https://docs.codeclimate.com/docs/the-code-page)
+4. [Tendencias](https://docs.codeclimate.com/docs/trends)
 
 ### Métricas
 Métricas de mantenibilidad (https://docs.codeclimate.com/docs/default-analysis-configuration)
 
 [Plugins](https://docs.codeclimate.com/docs/configuring-your-analysis#section-plugins) con métricas adicionales de seguridad:
-- Bandit (https://docs.codeclimate.com/docs/bandit)
-- Node Secrutiry Project (https://docs.codeclimate.com/docs/nodesecurity)
-- Brakeman OSS (https://docs.codeclimate.com/docs/brakeman)
-- Bundler-Audit (https://docs.codeclimate.com/docs/bundler-audit)
+- [Bandit](https://docs.codeclimate.com/docs/bandit)
+- [Node Secrutiry Project](https://docs.codeclimate.com/docs/nodesecurity)
+- [Brakeman OSS](https://docs.codeclimate.com/docs/brakeman)
+- [Bundler-Audit](https://docs.codeclimate.com/docs/bundler-audit)
