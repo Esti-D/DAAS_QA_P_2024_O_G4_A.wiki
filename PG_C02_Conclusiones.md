@@ -2,7 +2,7 @@
 Tras haber probado el SonarQube para analizar el proyecto Poolobject e inspeccionar otros proyectos que permiten visualizar los análisis realizados, la impresión que causa es que estamos ante una herramienta muy potente que ofrece diversos indicadores y métricas sobre el código analizado.
 Una característica importante que destaca es que permite la instalación dentro de nuestra propia infraestructura de desarrollo y así no tener que depender de conexión a internet para realizar el análisis de código.
 Aspectos que destacan del SonarQube:
-- Permite definir umbrales, tanto para el nuevo código analizado como para la totalidad del código del proyecto, para determinar si nuestro código debe ser "admitido" antes de poner el proyecto en producción, como son:
+- Permite definir umbrales, tanto para el nuevo código analizado como para la totalidad del código del proyecto, para que de este modo determinar si nuestro código debe ser "admitido" antes de poner el proyecto en producción, como son:
 > * el porcentaje de cobertura, 
 > * el porcentaje de líneas duplicadas,
 > * el número correspondiente a las diferentes alertas (bloqueante, crítica, major, minor o info),
