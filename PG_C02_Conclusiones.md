@@ -11,7 +11,7 @@ Aspectos que destacan del SonarQube:
 > * el rating de fiabilidad,
 > * el rating de seguridad,
 - Permite modificar o adaptar las diferentes reglas que tiene, pudiendo etiquetarlas (por ejemplo, code smell, unused, error-handling y así hasta 100 posibles etiquetas).
-- Revisión de alertas: una vez detectadas las alertas, éstas se pueden aceptar y asignar para solucionaras, se pueden marcar como falso positivo
+- Revisión de alertas: una vez detectadas las alertas, éstas o bien se pueden aceptar y asignar para solucionaras, o bien se pueden marcar como falso positivo.
 - Permite definir un perfil de calidad (Quality profile) a través del cual, el usuario puede establecer qué reglas son las que se van a utilizar para analizar el código.
 - Ofrece de un primer vistazo la situación global del proyecto en cuanto a los diferentes características analizadas (grado de seguridad, grado de mantenibilidad, grado de fiabilidad, cobertura, duplicidad, etc.).
 - Posibilidad de visualizar gráficamente la evolución de las diferentes indicadores como cobertura, duplicidad y número de alertas.
