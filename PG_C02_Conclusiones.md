@@ -36,7 +36,19 @@ Tal y como indican en la documentación de propia herramienta en el apartado "[Q
 
 
 ## Conclusiones Code Climate
+Code Climate es una herramienta bastante flexible, capaz de realizar un análisis de calidad de código para proyectos de diferentes lenguajes de programación. Sin embargo, esta herramienta está diseñada y enfocada entorno al análisis de código destinado al **desarrollo web**, principalmente con Ruby (y su framwork Ruby on Rails), JavaScript (y su entorno NodeJS) y otros lenguajes como PHP, Pyhton o Java.
+
+Una gran parte del potencial de esta herramienta reside en su capacidad para ser **ampliable, mediante el uso de plugins**, los cuales pueden ser de la selección de Code Climate o hechos por terceros. Los plugins ofrecen desde ampliación de los lenguajes de programación que se pueden analizar (el lenguaje [Elixir](https://docs.codeclimate.com/docs/credo) obtiene soporte gracias a un plugin), hasta la adición de otras medidas como las de seguridad ([brakerman](https://docs.codeclimate.com/docs/brakeman) es un plugin de seguridad para aplicaciones con Ruby on Rails) e incluso análisis más ampliados con más métricas para algunos lenguajes (análisis en profundidad de código [Java](https://docs.codeclimate.com/docs/sonar-java) por el plugin SonarJava).
+
+A modo de resumen, algunas de sus principales características son:
+- Análisis de mantenibilidad de hasta 14 lenguajes, métrica en la que queda algo por detras de Codacy y SonarQube
+- Se puede utilizar para analizar código de GitHub y Bitbuckets, en lo que es peor que las demás herramientas que ofrecen también integración con Gitlab y otras plataformas.
+- Es una herramienta de tipo Cloud, que puede gestionarse mediante su web y su API utilizando comandos.
+- Calcula hasta 9 métricas de análisis (algunas solo para los lenguajes soportados por los plugins de dichas métricas)
+- No es capaz de exportar los resultados directamente desde su aplicación.
+- Tiene soporte para configurar las reglas de análisis, mostrar deuda técnica y gestionar revisiones.
 
 
+Finalmente, en cuanto a su licencia, podemos utilizar la herramienta de forma **gratuita, aunque limitada**, para uso personal en repositorios de GitHub y en caso de querer comercialiar nuestro software necesitaremos adquirir alguna de sus licencias de pago. 
 
 ## Conclusión de general 
