@@ -80,7 +80,7 @@ Tras llevar a  cabo una evaluación de las herramientas anteriores en base a mé
 * **Visualización avanzada**: Sus 8 indicadores gráficos facilitan el seguimiento de tendencias, permitiendo una gestión efectiva de la calidad del software.
 * **Gestión de deuda técnica**: Única herramienta con control detallado sobre la deuda técnica, esencial en mantenibilidad y refactorización de código.
 
-Si bien **Codacy** y **Code Climate** ofrecen ventajas en automatización y personalización vía plugins, respectivamente, ninguna de ellas iguala la profundidad de **SonarQube** en términos de calidad del software y gestión de métricas avanzadas. Por su parte, **Codebeat** queda relegado a un rol complementario debido a su enfoque simplificado.
+Si bien otras herrameintas ofrecen ventajas en automatización y personalización vía plugins, respectivamente, ninguna de ellas iguala la profundidad de **SonarQube** en términos de calidad del software y gestión de métricas avanzadas. 
 
 ## Resumen comparativo de las herramientas de análisis de código analizadas según la ISO/IEC 25000
 
