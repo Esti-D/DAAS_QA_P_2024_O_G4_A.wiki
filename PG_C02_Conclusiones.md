@@ -30,32 +30,31 @@ Es significativo que no haya una métrica en particular en la que sea superior *
 
 Tal y como indican en la documentación de propia herramienta en el apartado "[Qué nos diferencia](https://hub.codebeat.co/docs/how-is-codebeat-different)", explican _"Nuestro enfoque es único en el sentido de que no le damos demasiada importancia a las puntuaciones y los gráficos, sino que nos centramos en una búsqueda constante de la excelencia"_. Su enfoque es brindar ayuda a los desarrolladores a mejorar, aportando una excelente revisión automatizada de código (según expresan).  No conciben Codebeat como herramienta única sino complementaria a otras.
 
-
 ## Conclusiones Codacy
+Codacy es una herramienta de análisis estático de código diseñada para mejorar la calidad del software mediante la detección automatizada de bugs y vulnerabilidades. A continuación, se destacan sus características principales en comparación con herramientas como SonarQube, Code Climate y Codebeat:
 
-Codacy es una herramienta de análisis estático de código que permite mejorar la calidad del software mediante la detección automatizada de bugs y vulnerabilidades y contempla las siguientes características que permiten su comparación con otras herramientas:
+* **Lenguajes soportados**: Compatible con 17 lenguajes de programación, superando a Codebeat y Code Climate, pero por debajo de los 36 de SonarQube.
+* **Integración con repositorios**: Se conecta con GitHub, GitLab y Bitbucket (3 plataformas), igualando a Codebeat, aunque SonarQube lidera con 5.
+* **Despliegue**: Funciona exclusivamente en la nube, a diferencia de SonarQube, que permite instalación local o en la nube.
+* **Métricas evaluadas**: Analiza 6 métricas clave, mientras que SonarQube ofrece 15, Code Climate 9 y Codebeat 4.
+* **Evaluación de calidad del código**: Evalúa una métrica de calidad (Mantenibilidad), igual que Codebeat y Code Climate, sin embargo, SonarQube ofrece 4 métricas diferenciadas.
+* **Personalización**: Permite ajustar reglas de análisis, una funcionalidad compartida con las demás herramientas.
+* **Exportación**: No ofrece exportación de resultados a CSV o XML, una funcionalidad disponible en SonarQube.
+* **Indicadores gráficos**: Proporciona 3 tipos de visualización, por debajo de Codebeat y Code Climate (4), y muy lejos de SonarQube (8).
+* **Análisis de deuda técnica**: Sí incluye esta funcionalidad.
+* **Gestión de revisiones**: Soporta revisiones manuales
+* **Licencia**: Limitada, al igual que las demás herramientas comparadas.
 
-* Lenguajes de Programación Soportados: Codacy admite 17 lenguajes, lo que lo coloca por encima de Codebeat y Code Climate, pero significativamente por debajo de SonarQube (36).
-* Integración con Repositorios: Compatible con GitHub, GitLab y Bitbucket (3 plataformas), en línea con Codebeat pero por debajo de SonarQube (5).
-* Tipo de Herramienta: Codacy es una herramienta basada en Cloud, a diferencia de SonarQube, que permite instalación tanto en la nube como en infraestructura local.
-* Número de Métricas Calculadas: Codacy evalúa 6 métricas, por debajo de SonarQube (15), Code Climate (9) y Codebeat (4).
-* Evaluación de Calidad: Se encuentra en el mismo nivel que Codebeat y Code Climate con 1 métrica, mientras que SonarQube es superior con 4 métricas.
-* Configuración de Reglas: Codacy permite personalizar reglas de análisis, al igual que las otras herramientas.
-* Exportación de Resultados: No permite exportar resultados en formatos como CSV o XML, a diferencia de SonarQube que sí lo hace.
-* Indicadores Gráficos: Codacy ofrece 3 indicadores gráficos, lo que lo coloca por debajo de Codebeat y Code Climate (4), y muy lejos de SonarQube (8).
-* Análisis de Deuda Técnica: Sí disponible en Codacy, al igual que Code Climate y SonarQube, mientras que Codebeat no lo soporta.
-* Gestión de Revisiones: Codacy permite gestionar revisiones manuales, una funcionalidad que no está disponible en Codebeat.
-* Tipo de Licencia: Limitada, similar a Codebeat, Code Climate y SonarQube.
+**Codacy** destaca por su fácil integración con repositorios y su automatización, lo que la hace una opción atractiva para equipos de desarrollo ágil que necesitan mantener estándares de calidad sin configuraciones complicadas. Su interfaz intuitiva y su flujo automatizado la convierten en una alternativa eficiente para proyectos pequeños o medianos con un enfoque en la detección temprana de errores.
 
-Su integración con múltiples repositorios y su capacidad para ofrecer revisiones automáticas lo convierten en una solución eficiente para equipos de desarrollo que buscan mantener estándares de calidad de código sin necesidad de configuraciones complejas.
+Sin embargo, tiene limitaciones importantes. No profundiza en **fiabilidad, eficiencia de rendimiento ni portabilidad**, aspectos cruciales en proyectos con altos requisitos de calidad y optimización del código. Además, **la ausencia de exportación de resultados** dificulta la generación de informes detallados para auditorías o cumplimiento de estándares corporativos.
 
-La herramienta presenta limitaciones en la evaluación de fiabilidad, eficiencia de rendimiento, compatibilidad, usabilidad y portabilidad, ya que no proporciona análisis detallados sobre estos aspectos, es una solución más orientada a una integración sencilla y rápida dentro del flujo de trabajo del desarrollo.
+Comparada con **Code Climate**, Codacy es más sencilla de usar, pero no ofrece la **flexibilidad de plugins personalizados** que permiten ampliar funcionalidades. Frente a **SonarQube**, Codacy queda muy por detrás en **cobertura de seguridad y métricas avanzadas**, lo que la hace menos adecuada para entornos donde la calidad del software es una prioridad estratégica.
 
-En comparación con Code Climate, ofrece una interfaz más intuitiva y un enfoque más automatizado para la detección de problemas de calidad, aunque Code Climate permite una mayor expansión mediante plugins personalizados. En términos de métricas y cobertura de seguridad, Codacy se encuentra por detrás de herramientas como SonarQube, que proporcionan análisis más exhaustivos.
-
-Codacy, sería una herramienta recomendable para aquellos proyectos que buscan una solución ligera y de fácil integración, pero en proyectos que requieran un análisis más profundo de métricas avanzadas de calidad, es recomendable complementarlo con herramientas más especializadas del tipo de SonarQube.
+Codacy es una buena opción para desarrolladores que buscamos una herramienta liviana y fácil de integrar. No obstante, para proyectos con necesidades de análisis avanzadas, auditoría de código o gestión de deuda técnica detallada, **SonarQube** es una opción claramente superior. Nuestra recomendación es complementar Codacy con otras  herramientas especializadas si se requiere un análisis más profundo del código.
 
 ## Conclusiones Code Climate
+
 Code Climate es una herramienta bastante flexible, capaz de realizar un análisis de calidad de código para proyectos de diferentes lenguajes de programación. Sin embargo, esta herramienta está diseñada y enfocada entorno al análisis de código destinado al **desarrollo web**, principalmente con Ruby (y su framwork Ruby on Rails), JavaScript (y su entorno NodeJS) y otros lenguajes como PHP, Pyhton o Java.
 
 Una gran parte del potencial de esta herramienta reside en su capacidad para ser **ampliable, mediante el uso de plugins**, los cuales pueden ser de la selección de Code Climate o hechos por terceros. Los plugins ofrecen desde ampliación de los lenguajes de programación que se pueden analizar (el lenguaje [Elixir](https://docs.codeclimate.com/docs/credo) obtiene soporte gracias a un plugin), hasta la adición de otras medidas como las de seguridad ([brakerman](https://docs.codeclimate.com/docs/brakeman) es un plugin de seguridad para aplicaciones con Ruby on Rails) e incluso análisis más ampliados con más métricas para algunos lenguajes (análisis en profundidad de código [Java](https://docs.codeclimate.com/docs/sonar-java) por el plugin SonarJava).
@@ -71,4 +70,34 @@ A modo de resumen, algunas de sus principales características son:
 
 Finalmente, en cuanto a su licencia, podemos utilizar la herramienta de forma **gratuita, aunque limitada**, para uso personal en repositorios de GitHub y en caso de querer comercialiar nuestro software necesitaremos adquirir alguna de sus licencias de pago. 
 
-## Conclusión de general 
+## Conclusión general 
+
+Tras llevar a  cabo una evaluación de las herramientas anteriores en base a métricas de calidad del software tales como ** personalización, integración, análisis de deuda técnica y visualización de resultados**, se confirma, por nuestra parte, que cada herramienta responde a necesidades específicas. Sin embargo, **SonarQube** se posiciona como la opción más completa y versátil para la mayoría de los escenarios, especialmente en proyectos con altos requerimientos de calidad y control y en base a los siguientes parámetros:
+
+* **Adecuación funcional**: Evalúa más métricas de calidad (15), incluyendo mantenibilidad, fiabilidad y seguridad, cumpliendo con los estándares ISO.
+* **Fiabilidad y seguridad**: Su análisis detallado previene vulnerabilidades y detecta problemas críticos antes de la implementación.
+* **Escalabilidad**: Permite instalación en la nube o en servidores locales, algo esencial para entornos empresariales y proyectos de gran envergadura.
+* **Visualización avanzada**: Sus 8 indicadores gráficos facilitan el seguimiento de tendencias, permitiendo una gestión efectiva de la calidad del software.
+* **Gestión de deuda técnica**: Única herramienta con control detallado sobre la deuda técnica, esencial en mantenibilidad y refactorización de código.
+
+Si bien **Codacy** y **Code Climate** ofrecen ventajas en automatización y personalización vía plugins, respectivamente, ninguna de ellas iguala la profundidad de **SonarQube** en términos de calidad del software y gestión de métricas avanzadas. Por su parte, **Codebeat** queda relegado a un rol complementario debido a su enfoque simplificado.
+
+## Resumen comparativo de las herramientas de análisis de código analizadas según la ISO/IEC 25000
+
+| **Característica ISO/IEC 25000** | **SonarQube** | **Codebeat** | **Codacy** | **Code Climate** |
+|-------------------------------|-------------|----------|--------|-------------|
+| **Adecuación Funcional**      | ✔✔✔        | ✔        | ✔✔     | ✔✔          |
+| **Fiabilidad**                | ✔✔✔        | ✔        | ✔✔     | ✔           |
+| **Seguridad**                 | ✔✔✔        | ❌       | ✔      | ✔           |
+| **Mantenibilidad**            | ✔✔✔        | ✔        | ✔✔     | ✔           |
+| **Portabilidad**              | ✔✔         | ✔✔       | ✔✔✔    | ❌          |
+| **Eficiencia de Rendimiento** | ✔✔         | ✔✔       | ✔✔     | ✔✔          |
+| **Compatibilidad**            | ✔✔✔        | ✔✔       | ✔✔     | ✔✔          |
+
+✔✔✔ = Muy Alto | ✔✔ = Medio | ✔ = Bajo | ❌ = No Disponible
+
+**Codacy y Code Climate** pueden ser alternativas viables para entornos ágiles con menor necesidad de análisis exhaustivo. Mientras que Codacy es ideal para equipos con flujos de trabajo CI/CD, Code Climate se adapta mejor a proyectos web que requieren personalización.
+
+**Codebeat**, por su parte, la recomendaríamos únicamente como apoyo complementario, ya que no destaca en ningún aspecto crítico.
+
+**SonarQube** sobresale como el estándar de referencia en análisis de calidad del código, alineándose con los principios de ISO/IEC 25000 tal y como se ha reflejado en la tabla comparativa anterior y es por ella la herramienta seleccionada por nuestra parte para aquellos llevar a cabo un análisis profundo, escalable y alineado con los estándares de calidad del software y es particularmente relevante proyectos y auditorías de calidad, donde el control sobre la deuda técnica, fiabilidad y seguridad sean clave.
