@@ -72,7 +72,7 @@ Finalmente, en cuanto a su licencia, podemos utilizar la herramienta de forma **
 
 ## Conclusión general 
 
-Tras llevar a  cabo una evaluación de las herramientas anteriores en base a métricas de calidad del software tales como ** personalización, integración, análisis de deuda técnica y visualización de resultados**, se confirma, por nuestra parte, que cada herramienta responde a necesidades específicas. Sin embargo, **SonarQube** se posiciona como la opción más completa y versátil para la mayoría de los escenarios, especialmente en proyectos con altos requerimientos de calidad y control y en base a los siguientes parámetros:
+Tras llevar a  cabo una evaluación de las herramientas anteriores en base a métricas de calidad del software tales como **personalización, integración, análisis de deuda técnica y visualización de resultados**, se confirma, por nuestra parte, que cada herramienta responde a necesidades específicas. Sin embargo, **SonarQube** se posiciona como la opción más completa y versátil para la mayoría de los escenarios, especialmente en proyectos con altos requerimientos de calidad y control y en base a los siguientes parámetros:
 
 * **Adecuación funcional**: Evalúa más métricas de calidad (15), incluyendo mantenibilidad, fiabilidad y seguridad, cumpliendo con los estándares ISO.
 * **Fiabilidad y seguridad**: Su análisis detallado previene vulnerabilidades y detecta problemas críticos antes de la implementación.
