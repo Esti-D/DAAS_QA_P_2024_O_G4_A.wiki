@@ -33,7 +33,15 @@ Tal y como indican en la documentación de propia herramienta en el apartado "[Q
 
 ## Conclusiones Codacy
 
+Codacy es una herramienta de análisis estático de código que permite mejorar la calidad del software mediante la detección automatizada de bugs y vulnerabilidades. 
 
+Su integración con múltiples repositorios y su capacidad para ofrecer revisiones automáticas lo convierten en una solución eficiente para equipos de desarrollo que buscan mantener estándares de calidad de código sin necesidad de configuraciones complejas.
+
+La herramienta presenta limitaciones en la evaluación de fiabilidad, eficiencia de rendimiento, compatibilidad, usabilidad y portabilidad, ya que no proporciona análisis detallados sobre estos aspectos, es una solución más orientada a una integración sencilla y rápida dentro del flujo de trabajo del desarrollo.
+
+En comparación con Code Climate, ofrece una interfaz más intuitiva y un enfoque más automatizado para la detección de problemas de calidad, aunque Code Climate permite una mayor expansión mediante plugins personalizados. En términos de métricas y cobertura de seguridad, Codacy se encuentra por detrás de herramientas como SonarQube, que proporcionan análisis más exhaustivos.
+
+Codacy, sería una herramienta recomendable para aquellos proyectos que buscan una solución ligera y de fácil integración, pero en proyectos que requieran un análisis más profundo de métricas avanzadas de calidad, es recomendable complementarlo con herramientas más especializadas del tipo de SonarQube.
 
 ## Conclusiones Code Climate
 Code Climate es una herramienta bastante flexible, capaz de realizar un análisis de calidad de código para proyectos de diferentes lenguajes de programación. Sin embargo, esta herramienta está diseñada y enfocada entorno al análisis de código destinado al **desarrollo web**, principalmente con Ruby (y su framwork Ruby on Rails), JavaScript (y su entorno NodeJS) y otros lenguajes como PHP, Pyhton o Java.
