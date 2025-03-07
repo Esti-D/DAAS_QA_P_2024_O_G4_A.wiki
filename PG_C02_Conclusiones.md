@@ -33,7 +33,19 @@ Tal y como indican en la documentación de propia herramienta en el apartado "[Q
 
 ## Conclusiones Codacy
 
-Codacy es una herramienta de análisis estático de código que permite mejorar la calidad del software mediante la detección automatizada de bugs y vulnerabilidades. 
+Codacy es una herramienta de análisis estático de código que permite mejorar la calidad del software mediante la detección automatizada de bugs y vulnerabilidades y contempla las siguientes características que permiten su comparación con otras herramientas:
+
+* Lenguajes de Programación Soportados: Codacy admite 17 lenguajes, lo que lo coloca por encima de Codebeat y Code Climate, pero significativamente por debajo de SonarQube (36).
+* Integración con Repositorios: Compatible con GitHub, GitLab y Bitbucket (3 plataformas), en línea con Codebeat pero por debajo de SonarQube (5).
+* Tipo de Herramienta: Codacy es una herramienta basada en Cloud, a diferencia de SonarQube, que permite instalación tanto en la nube como en infraestructura local.
+* Número de Métricas Calculadas: Codacy evalúa 6 métricas, por debajo de SonarQube (15), Code Climate (9) y Codebeat (4).
+* Evaluación de Calidad: Se encuentra en el mismo nivel que Codebeat y Code Climate con 1 métrica, mientras que SonarQube es superior con 4 métricas.
+* Configuración de Reglas: Codacy permite personalizar reglas de análisis, al igual que las otras herramientas.
+* Exportación de Resultados: No permite exportar resultados en formatos como CSV o XML, a diferencia de SonarQube que sí lo hace.
+* Indicadores Gráficos: Codacy ofrece 3 indicadores gráficos, lo que lo coloca por debajo de Codebeat y Code Climate (4), y muy lejos de SonarQube (8).
+* Análisis de Deuda Técnica: Sí disponible en Codacy, al igual que Code Climate y SonarQube, mientras que Codebeat no lo soporta.
+* Gestión de Revisiones: Codacy permite gestionar revisiones manuales, una funcionalidad que no está disponible en Codebeat.
+* Tipo de Licencia: Limitada, similar a Codebeat, Code Climate y SonarQube.
 
 Su integración con múltiples repositorios y su capacidad para ofrecer revisiones automáticas lo convierten en una solución eficiente para equipos de desarrollo que buscan mantener estándares de calidad de código sin necesidad de configuraciones complejas.
 
