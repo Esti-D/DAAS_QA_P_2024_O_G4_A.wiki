@@ -100,4 +100,4 @@ Si bien otras herrameintas ofrecen ventajas en automatización y personalizació
 
 **Codebeat**, por su parte, la recomendaríamos únicamente como apoyo complementario, ya que no destaca en ningún aspecto crítico.
 
-**SonarQube** sobresale como el estándar de referencia en análisis de calidad del código, alineándose con los principios de ISO/IEC 25000 tal y como se ha reflejado en la tabla comparativa anterior y es por ella la herramienta seleccionada por nuestra parte para aquellos llevar a cabo un análisis profundo, escalable y alineado con los estándares de calidad del software y es particularmente relevante proyectos y auditorías de calidad, donde el control sobre la deuda técnica, fiabilidad y seguridad sean clave.
+**SonarQube** sobresale como el estándar de referencia en análisis de calidad del código, alineándose con los principios de ISO/IEC 25000, tal y como se ha reflejado en la tabla comparativa anterior, y es por ella la herramienta seleccionada por nuestra parte para proyectos en los que necesitamos llevar a cabo un análisis profundo, escalable y alineado con los estándares de calidad del software.
