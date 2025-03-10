@@ -26,3 +26,6 @@ Participantes:
 * Codebeat https://codebeat.co/
 * Code Climate https://codeclimate.com/
 * Sonar Qube https://www.sonarqube.org/
+
+**Análisis de la calidad del código **
+* Partiendo de la herramienta seleccionada se llevará a cabo un análisis del código del repositorio https://github.com/Esti-D/DASS_GRUPO_LAAE 
