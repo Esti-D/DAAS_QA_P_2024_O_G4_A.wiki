@@ -5,7 +5,7 @@ Aspectos que destacan del SonarQube:
 - Permite definir umbrales, tanto para el nuevo código analizado como para la totalidad del código del proyecto, para que de este modo determinar si nuestro código debe ser "admitido" antes de poner el proyecto en producción, como son:
 > * el porcentaje de cobertura, 
 > * el porcentaje de líneas duplicadas,
-> * el número correspondiente a las diferentes alertas (bloqueante, crítica, major, minor o info),
+> * el número correspondiente al grado de las alertas (bloqueante, alta, media, baja o informativa),
 > * la deuda técnica (indicando el tiempo máximo aceptable),
 > * el rating de mantenibilidad,
 > * el rating de fiabilidad,
