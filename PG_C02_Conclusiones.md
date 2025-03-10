@@ -18,6 +18,7 @@ Aspectos que destacan del SonarQube:
 
 Es por todo ello que la flexibilidad y versatilidad que ofrece SonarQube, gracias a sus múltiples opciones, la convierten en una herramienta muy útil e idónea para una amplia variedad de proyectos y para cualquier tipo de usuario.
 
+[enlace video SonarQube](https://universidaddeburgos-my.sharepoint.com/:v:/r/personal/edr1006_alu_ubu_es/Documents/DASS_grupo/sonarQube.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Zz7Qgq)
 
 ## Conclusiones Codebeat
 Analisis comparativo de Codebeat VS Resto de herramientas ( [tabla de métricas](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/PG_C02_Evaluaci%C3%B3n_herramientas))
@@ -29,6 +30,8 @@ Analisis comparativo de Codebeat VS Resto de herramientas ( [tabla de métricas]
 Es significativo que no haya una métrica en particular en la que sea superior **Codebeat** sobre todas las demás herramientas y otro punto a destacar es que **Codebeat** no supera en ninguna métrica a SonarQube.
 
 Tal y como indican en la documentación de propia herramienta en el apartado "[Qué nos diferencia](https://hub.codebeat.co/docs/how-is-codebeat-different)", explican _"Nuestro enfoque es único en el sentido de que no le damos demasiada importancia a las puntuaciones y los gráficos, sino que nos centramos en una búsqueda constante de la excelencia"_. Su enfoque es brindar ayuda a los desarrolladores a mejorar, aportando una excelente revisión automatizada de código (según expresan).  No conciben Codebeat como herramienta única sino complementaria a otras.
+
+[enlace video Codebeat](https://universidaddeburgos-my.sharepoint.com/:v:/r/personal/edr1006_alu_ubu_es/Documents/DASS_grupo/codebeat.webm?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=q799cL)
 
 ## Conclusiones Codacy
 Codacy es una herramienta de análisis estático de código diseñada para mejorar la calidad del software mediante la detección automatizada de bugs y vulnerabilidades. A continuación, se destacan sus características principales en comparación con herramientas como SonarQube, Code Climate y Codebeat:
@@ -53,6 +56,8 @@ Comparada con **Code Climate**, Codacy es más sencilla de usar, pero no ofrece 
 
 Codacy es una buena opción para desarrolladores que buscamos una herramienta liviana y fácil de integrar. No obstante, para proyectos con necesidades de análisis avanzadas, auditoría de código o gestión de deuda técnica detallada, **SonarQube** es una opción claramente superior. Nuestra recomendación es complementar Codacy con otras  herramientas especializadas si se requiere un análisis más profundo del código.
 
+[enlace video Codacy](https://universidaddeburgos-my.sharepoint.com/:v:/r/personal/edr1006_alu_ubu_es/Documents/DASS_grupo/Codacy.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=x2qBua)
+
 ## Conclusiones Code Climate
 
 Code Climate es una herramienta bastante flexible, capaz de realizar un análisis de calidad de código para proyectos de diferentes lenguajes de programación. Sin embargo, esta herramienta está diseñada y enfocada entorno al análisis de código destinado al **desarrollo web**, principalmente con Ruby (y su framwork Ruby on Rails), JavaScript (y su entorno NodeJS) y otros lenguajes como PHP, Pyhton o Java.
@@ -60,17 +65,19 @@ Code Climate es una herramienta bastante flexible, capaz de realizar un análisi
 Una gran parte del potencial de esta herramienta reside en su capacidad para ser **ampliable, mediante el uso de plugins**, los cuales pueden ser de la selección de Code Climate o hechos por terceros. Los plugins ofrecen desde ampliación de los lenguajes de programación que se pueden analizar (el lenguaje [Elixir](https://docs.codeclimate.com/docs/credo) obtiene soporte gracias a un plugin), hasta la adición de otras medidas como las de seguridad ([brakerman](https://docs.codeclimate.com/docs/brakeman) es un plugin de seguridad para aplicaciones con Ruby on Rails) e incluso análisis más ampliados con más métricas para algunos lenguajes (análisis en profundidad de código [Java](https://docs.codeclimate.com/docs/sonar-java) por el plugin SonarJava).
 
 A modo de resumen, algunas de sus principales características son:
-- Análisis de mantenibilidad de hasta 14 lenguajes, métrica en la que queda algo por detras de Codacy y SonarQube
+- Análisis de mantenibilidad de hasta 14 lenguajes, métrica en la que queda algo por detrás de Codacy y SonarQube
 - Se puede utilizar para analizar código de GitHub y Bitbuckets, en lo que es peor que las demás herramientas que ofrecen también integración con Gitlab y otras plataformas.
 - Es una herramienta de tipo Cloud, que puede gestionarse mediante su web y su API utilizando comandos.
 - Calcula hasta 9 métricas de análisis (algunas solo para los lenguajes soportados por los plugins de dichas métricas)
 - No es capaz de exportar los resultados directamente desde su aplicación.
 - Tiene soporte para configurar las reglas de análisis, mostrar deuda técnica y gestionar revisiones.
 
+Finalmente, en cuanto a su licencia, podemos utilizar la herramienta de forma **gratuita, aunque limitada**, para uso personal en repositorios de GitHub y en caso de querer comercializar nuestro software necesitaremos adquirir alguna de sus licencias de pago. 
 
-Finalmente, en cuanto a su licencia, podemos utilizar la herramienta de forma **gratuita, aunque limitada**, para uso personal en repositorios de GitHub y en caso de querer comercialiar nuestro software necesitaremos adquirir alguna de sus licencias de pago. 
+[enlace video Code Climate](https://universidaddeburgos-my.sharepoint.com/:v:/r/personal/edr1006_alu_ubu_es/Documents/DASS_grupo/CodeClimate.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JToV49)
 
 ## Conclusión general 
+[enlace video métricas proyecto PoolObject](https://universidaddeburgos-my.sharepoint.com/:v:/r/personal/edr1006_alu_ubu_es/Documents/DASS_grupo/Video_Final_completo_VF.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=57jamV)
 
 Tras llevar a  cabo una evaluación de las herramientas anteriores en base a métricas de calidad del software tales como **personalización, integración, análisis de deuda técnica y visualización de resultados**, se confirma, por nuestra parte, que cada herramienta responde a necesidades específicas. Sin embargo, **SonarQube** se posiciona como la opción más completa y versátil para la mayoría de los escenarios, especialmente en proyectos con altos requerimientos de calidad y control y en base a los siguientes parámetros:
 
@@ -80,7 +87,7 @@ Tras llevar a  cabo una evaluación de las herramientas anteriores en base a mé
 * **Visualización avanzada**: Sus 8 indicadores gráficos facilitan el seguimiento de tendencias, permitiendo una gestión efectiva de la calidad del software.
 * **Gestión de deuda técnica**: Única herramienta con control detallado sobre la deuda técnica, esencial en mantenibilidad y refactorización de código.
 
-Si bien otras herrameintas ofrecen ventajas en automatización y personalización vía plugins, respectivamente, ninguna de ellas iguala la profundidad de **SonarQube** en términos de calidad del software y gestión de métricas avanzadas. 
+Si bien otras herramientas ofrecen ventajas en automatización y personalización vía plugins, respectivamente, ninguna de ellas iguala la profundidad de **SonarQube** en términos de calidad del software y gestión de métricas avanzadas. 
 
 ## Resumen comparativo de las herramientas de análisis de código analizadas según la ISO/IEC 25000
 
