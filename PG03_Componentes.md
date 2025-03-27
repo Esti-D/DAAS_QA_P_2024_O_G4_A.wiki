@@ -29,18 +29,18 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Ahmad Mareie     | broadleaf.company                                    | 12           |
-| Ahmad Mareie     | broadleaf.admin                                      | 7977         |
-| Ahmad Mareie     | broadleaf.cms                                        | 11220        |
-| Ahmad Mareie     | broadleaf.openadmin                                  | 47518        |
-| Ahmad Mareie     | broadleaf.api                                        | 33           |
-| Ahmad Mareie     | broadleaf.common                                     | 47041        |
-| Ahmad Mareie     | broadleaf.core                                       | 81793        |
-| Ahmad Mareie     | broadleaf.site                                       | 35           |
-| Ahmad Mareie     | broadleaf.test                                       | 2936         |
-| Ahmad Mareie     | broadleaf.profile                                    | 8177         |
-| Ahmad Mareie     | broadleaf.arch                                       | 42           |
-| Ahmad Mareie     | broadleaf.security                                   | 100          |
+| Ahmad Mareie     | broadleafcommerce.company                            | 12           |
+| Ahmad Mareie     | broadleafcommerce.admin                              | 7977         |
+| Ahmad Mareie     | broadleafcommerce.cms                                | 11220        |
+| Ahmad Mareie     | broadleafcommerce.openadmin                          | 47518        |
+| Ahmad Mareie     | broadleafcommerce.api                                | 33           |
+| Ahmad Mareie     | broadleafcommerce.common                             | 47041        |
+| Ahmad Mareie     | broadleafcommerce.core                               | 81793        |
+| Ahmad Mareie     | broadleafcommerce.site                               | 35           |
+| Ahmad Mareie     | broadleafcommerce.test                               | 2936         |
+| Ahmad Mareie     | broadleafcommerce.profile                            | 8177         |
+| Ahmad Mareie     | broadleafcommerce.arch                               | 42           |
+| Ahmad Mareie     | broadleafcommerce.security                           | 100          |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  | 206884       |
 
