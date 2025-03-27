@@ -41,7 +41,6 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Ahmad Mareie     | profile                                              | 8177         |
 | Ahmad Mareie     | arch                                                 | 42           |
 | Ahmad Mareie     | security                                             | 100          |
-| Ahmad Mareie     | merge                                                | 12           |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  | 206884       |
 
