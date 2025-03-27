@@ -4,41 +4,62 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno1/Grupo1   | Componente 11                                        |              |
-| Alumno1/Grupo1   | Componente 12                                        |              |
-| Alumno1/Grupo1   | Componente 13                                        |              |
-| Alumno1/Grupo1   | Componente 14                                        |              |
+| Adrián Zamora    | model                                                | 96           |
+| Adrián Zamora    | owner                                                | 1092         |
+| Adrián Zamora    | system                                               | 113          |
+| Adrián Zamora    | vet                                                  | 208          |
+| Adrián Zamora    | service                                              | 177          |
 |------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+|                  | Suma total de TLLOC                                  | 1686         |
 
-| Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
-|------------------|------------------------------------------------------|--------------|
-| Alumno2/Grupo2   | Componente 21                                        |              |
-| Alumno2/Grupo2   | Componente 22                                        |              |
-| Alumno2/Grupo2   | Componente 23                                        |              |
-| Alumno2/Grupo2   | Componente 24                                        |              |
-|------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
-
-
-| Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
-|------------------|------------------------------------------------------|--------------|
-| Alumno3/Grupo3   | Componente 31                                        |              |
-| Alumno3/Grupo3   | Componente 32                                        |              |
-| Alumno3/Grupo3   | Componente 33                                        |              |
-| Alumno3/Grupo3   | Componente 34                                        |              |
-|------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+| Nombre apellidos     | Descripción del componente/aplicación            | TLLOC totales|
+|----------------------|--------------------------------------------------|--------------|
+| Luis Ignacio de Luna | common                                           | 68           |
+| Luis Ignacio de Luna | config                                           | 158          |
+| Luis Ignacio de Luna | controller                                       | 127          |
+| Luis Ignacio de Luna | exception                                        | 82           |
+| Luis Ignacio de Luna | mapper                                           | 33           |
+| Luis Ignacio de Luna | model                                            | 39           |
+| Luis Ignacio de Luna | repository                                       | 64           |
+| Luis Ignacio de Luna | request                                          | 45           |
+| Luis Ignacio de Luna | service                                          | 124          |
+|----------------------|--------------------------------------------------|--------------|
+|                      | Suma total de TLLOC                              | 830          |
 
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno4/Grupo4   | Componente 41                                        |              |
-| Alumno4/Grupo4   | Componente 42                                        |              |
-| Alumno4/Grupo4   | Componente 43                                        |              |
-| Alumno4/Grupo4   | Componente 44                                        |              |
+| Ahmad Mareie     | company                                              | 12           |
+| Ahmad Mareie     | admin                                                | 7977         |
+| Ahmad Mareie     | cms                                                  | 11220        |
+| Ahmad Mareie     | openadmin                                            | 47518        |
+| Ahmad Mareie     | api                                                  | 33           |
+| Ahmad Mareie     | common                                               | 47041        |
+| Ahmad Mareie     | core                                                 | 81793        |
+| Ahmad Mareie     | site                                                 | 35           |
+| Ahmad Mareie     | test                                                 | 2936         |
+| Ahmad Mareie     | profile                                              | 8177         |
+| Ahmad Mareie     | arch                                                 | 42           |
+| Ahmad Mareie     | security                                             | 100          |
+| Ahmad Mareie     | merge                                                | 12           |
 |------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+|                  | Suma total de TLLOC                                  | 206884       |
+
+
+| Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
+|------------------|------------------------------------------------------|--------------|
+| Estíbalitz Díez  | config                                               | 134          |
+| Estíbalitz Díez  | controller                                           | 208          |
+| Estíbalitz Díez  | exception                                            | 48           |
+| Estíbalitz Díez  | model                                                | 370          |
+| Estíbalitz Díez  | payload                                              | 433          |
+| Estíbalitz Díez  | repository                                           | 67           |
+| Estíbalitz Díez  | security                                             | 247          |
+| Estíbalitz Díez  | service                                              | 196          |
+| Estíbalitz Díez  | util                                                 | 47           |
+| Estíbalitz Díez  | audit                                                | 61           |
+|------------------|------------------------------------------------------|--------------|
+|                  | Suma total de TLLOC                                  | 1807         |
 
 
 
