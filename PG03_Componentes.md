@@ -14,15 +14,15 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos     | Descripción del componente/aplicación            | TLLOC totales|
 |----------------------|--------------------------------------------------|--------------|
-| Luis Ignacio de Luna | shortner.common                                  | 68           |
-| Luis Ignacio de Luna | shortner.config                                  | 158          |
-| Luis Ignacio de Luna | shortner.controller                              | 127          |
-| Luis Ignacio de Luna | shortner.exception                               | 82           |
-| Luis Ignacio de Luna | shortner.mapper                                  | 33           |
-| Luis Ignacio de Luna | shortner.model                                   | 39           |
-| Luis Ignacio de Luna | shortner.repository                              | 64           |
-| Luis Ignacio de Luna | shortner.request                                 | 45           |
-| Luis Ignacio de Luna | shortner.service                                 | 124          |
+| Luis Ignacio de Luna | shortener.common                                 | 68           |
+| Luis Ignacio de Luna | shortener.config                                 | 158          |
+| Luis Ignacio de Luna | shortener.controller                             | 127          |
+| Luis Ignacio de Luna | shortener.exception                              | 82           |
+| Luis Ignacio de Luna | shortener.mapper                                 | 33           |
+| Luis Ignacio de Luna | shortener.model                                  | 39           |
+| Luis Ignacio de Luna | shortener.repository                             | 64           |
+| Luis Ignacio de Luna | shortener.request                                | 45           |
+| Luis Ignacio de Luna | shortener.service                                | 124          |
 |----------------------|--------------------------------------------------|--------------|
 |                      | Suma total de TLLOC                              | 830          |
 
