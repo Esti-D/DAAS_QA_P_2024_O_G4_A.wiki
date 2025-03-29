@@ -18,7 +18,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |-----------------------------------|------------|
 |P04-APLICACION DE ENCUESTAS-**ED** |  1 - 1     |
 |P03-BROADLEAF-**AMP**              |  1 - 1     |
-|P02-URLSHORTHENER-**LIDL**         |            |
+|P02-URLSHORTHENER-**LIDL**         |  1 - 2     |
 |P01-SPRING-PETCLINIC-**AZ**        |  1 - 1     |
 
 ### Métricas de Componente
