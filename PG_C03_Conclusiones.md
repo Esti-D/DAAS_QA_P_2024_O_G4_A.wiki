@@ -31,6 +31,8 @@ fuera rango | 64% | 10% | 7%| 38% | 43%  |31% | 5%  | 38% | 43% | 17%  | 6%   | 
 
 Y sin entrar en más detalles de un  modo general se puede concluir que las clases y componentes del sistema son demasiado complejos y acoplados. Estas áreas deben ser una prioridad en el proceso de refactorización para mejorar la calidad y mantenibilidad del sistema.
 
+[enlace excel](https://universidaddeburgos-my.sharepoint.com/:x:/r/personal/edr1006_alu_ubu_es/Documents/DASS_grupo/Practica_03/AnalisisCsvCompleto_P03.xlsx?d=w4dc476b11131432781979e56e3ffd4cc&csf=1&web=1&e=Bsblfm)
+
 ## Conclusión de general convergencia
 
 
