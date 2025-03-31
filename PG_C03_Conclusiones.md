@@ -2,7 +2,21 @@ Analizar los valores de las medidas (umbrales y anómalos)  desglosando por auto
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 1 - P01 - SPRING  PETCLINIC
 
+La tabla de resumen de los valores detectados para las diferentes métricas, combinando las de método, clase y paquete:
 
+métrica | CBO | DIT | LCOM5 | NLM | NLPM | NM | NOC | NPM | RFC |  WMC | McCC | TLLOC | 
+--------|-----|-----|-------|-----|------|----|-----|-----|-----|------|------|-------|
+fuera rango | 33% | 20% | 33%| 26% | 15%  |42% | 9%  | 13% | 35% | 33%  | 12%   | 60%  |
+
+* TLLOC: El 60% de los componentes del sistema tienen extensiones fuera de los umbrales, lo que indica un problema de modularidad en los paquetes.
+* CBO: El acoplamiento entre clases es excesivo, superando el umbral en un 33%. Esto puede dificultar la reutilización y el mantenimiento de las clases.
+* LCOM5: Esta métrica indica una baja cohesión entre los métodos de los diferentes componentes, con un 33% de los métodos fuera de rango. Estos métodos apenas comparten atributos, lo que impide la compartición de funcionalidades entre clases y dificulta el mantenimiento.
+* NLM: El número de parámetros con el que cuentan los métodos excede los umbrales en un 26% de las clases. Esto dificulta el entendimiento y análisis de los métodos.
+* NM: Un 42% de las clases tiene un número de métodos que excede el recomendado, lo que indica que se podrían crear más clases para reducir la carga de métodos por clase.
+* RFC: Las responsabilidades por clase exceden los umbrales en un 35%. Es decir, hay clases que se responsabilizan de una gran cantidad de funcionalidades o, por el contrario, apenas interactúan con el sistema.
+* WMC: La complejidad estructural es excesiva en el 33% de las clases del sistema, lo que hace más probable la ocurrencia de errores difíciles de detectar y solucionar.
+
+El resto de las métricas no se encuentran fuera de los rangos críticos, sin embargo, las métricas enumeradas anteriormente sí lo están. Es necesario refactorizar las clases y métodos para evitar que las altas complejidades de estos puedan afectar la calidad del sistema a medida que crezca.
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 2 - P02 - URLSHORTHENER
 En el análisis realizado se han detectado los siguientes valores fuera de umbrales en el análisis de clases aplican  a las siguientes:
