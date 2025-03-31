@@ -5,10 +5,43 @@ Analizar los valores de las medidas (umbrales y anómalos)  desglosando por auto
 
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 2 - P02 - URLSHORTHENER
+En el análisis realizado se han detectado los siguientes valores fuera de umbrales en el análisis de clases aplican  a las siguientes:
+clase: CBO, DIT, LCOM5, NLM, NLPM, NM, NOC, NPM, RFC,WNC; método: McCC; package: TLLOC
 
+métrica | CBO | DIT | LCOM5 | NLM | NLPM | NM | NOC | NPM | RFC |  WMC | McCC | TLLOC | 
+--------|-----|-----|-------|-----|------|----|-----|-----|-----|------|------|-------|
+fuera rango | 14% | 19% | 19%| 19% | 24%  |24% | 5%  | 24% | 19% | 19%  | 11%   | 100%  |
 
+* TLLOC:  Este es un hallazgo crítico. Indica que todos los paquetes o componentes principales del sistema exceden el tamaño recomendado. Esto sugiere una falta generalizada de modularidad a nivel de paquete/componente. Componentes tan grandes son difíciles de entender, probar de forma aislada, desplegar independientemente y mantener. Es un indicador fuerte de baja cohesión a gran escala
+* CBO: : El 14% de las clases tienen un acoplamiento excesivo con otras. Si bien no es la mayoría, es una proporción significativa. Señala que el alto acoplamiento no es solo un problema de unas pocas clases extremas, sino un patrón presente en una parte notable del sistema, dificultando la reutilización y aumentando el riesgo de efectos dominó en los cambios. 
+* RFC: Casi una quinta parte de las clases tienen un RFC demasiado alto. Esto significa que interactúan con, o pueden llamar a, un número excesivo de otros métodos. Estas clases son complejas de entender en términos de su comportamiento e interacciones, y especialmente difíciles de probar unitariamente, ya que sus "respuestas" dependen de muchas otras partes del sistema. Refuerza el problema del acoplamiento y sugiere complejidad en las interacciones.
+* NLPM: Casi una cuarta parte de los componentes, probablemente clases que contienen estos métodos, tienen métodos con demasiados parámetros. Esto dificulta la llamada a estos métodos, los hace menos legibles y a menudo indica que el método está haciendo demasiado o que falta una abstracción).
+* NPM: Coincidente con NPM, un 24% de las clases tienen un número total de métodos, públicos + privados o protegidos excesivo. Esto refuerza la idea de que estas clases son demasiado grandes y complejas, asumiendo demasiadas responsabilidades, una baja cohesión.
+* NM: Número total de métodos elevado. Indica posible mala división de responsabilidades
+* NLM: : Similar a NM, esto indica que casi una quinta parte de las clases definen demasiados métodos internamente, reforzando la idea de clases sobrecargadas y con baja cohesión.
+* DIT: El 19% de las clases pertenecen a jerarquías de herencia que superan la profundidad recomendada. Una proporción significativa del sistema podría estar sufriendo de los problemas asociados a jerarquías profundas: complejidad, rigidez, fragilidad, es decir, un efecto dominó en cambios de clases base.
+* LCOM5:  El 19% de las clases muestran una falta de cohesión significativa, un valor LCOM5 alto indica baja cohesión. Esto significa que sus métodos tienden a operar sobre conjuntos distintos de variables de instancia. Es una señal clara de que estas clases agrupan funcionalidades no relacionadas y deberían dividirse siguiendo el Principio de Responsabilidad Única. Correlaciona fuertemente con NM y NPM altos. 
+* WMC: El 19% de las clases son excesivamente complejas en su conjunto, la suma de la complejidad ciclomática de todos sus métodos es muy alta. Estas clases son focos de riesgo: difíciles de entender, modificar sin errores y probar exhaustivamente. Se correlaciona con alta McCC, NM y LCOM5
+* NOC: Un 5% de las clases tienen demasiadas subclases directas. Aunque es el porcentaje más bajo entre las métricas de clase, indica que existen algunos puntos en las jerarquías donde una clase base es extendida por muchas otras. Modificar estas clases base es particularmente arriesgado debido al alto impacto potencial.
+
+* McCC: El 11% de los métodos individuales tienen una complejidad ciclomática por encima del umbral. Esto confirma cuantitativamente el problema detectado con el promedio (15) y el máximo (40). Aunque no es el porcentaje más alto, afecta a la unidad fundamental del código, el método y estos métodos complejos son puntos calientes para errores y dificultad de mantenimiento.
+
+Del análisis anterior se desprenden las siguientes conclusiones:
+* Problema estructural generalizado: El hallazgo más alarmante es el 100% de TLLOC fuera de rango. Indica un problema fundamental en la descomposición del sistema en componentes/paquetes manejables. Todos son demasiado grandes, lo que inevitablemente lleva a problemas de cohesión, acoplamiento y complejidad.
+
+* Clases demasiado grandes y falta de cohesión: Los altos porcentajes para NM (24%), NPM (24%), LCOM5 (19%) y WMC (19%) pintan un cuadro claro: una proporción significativa (alrededor del 20-25%) de las clases son demasiado grandes, hacen demasiadas cosas  y son internamente complejas.
+* Complejidad y Acoplamiento Interconectados: La complejidad (McCC 11%, WMC 19%) y el acoplamiento (CBO 14%, RFC 19%) son problemas significativos y a menudo relacionados. Las clases complejas tienden a necesitar interactuar con muchas otras, y viceversa.
+* Uso Problemático de la Herencia: El 19% de clases con DIT alto sugiere que la herencia se usa extensivamente y, en muchos casos, creando jerarquías demasiado profundas, lo que añade rigidez y complejidad.
+* Interfaces de Método Complicadas: El 24% de NLPM fuera de rango  apunta a problemas en las signaturas de los métodos, dificultando su uso y comprensión.
+
+Este perfil de métricas sugiere un sistema con:
+* Alto coste de mantenimiento y evolución.
+* Riesgo elevado de introducir defectos al modificar código.
+* Dificultad para que nuevos desarrolladores se incorporen y entiendan la base de código.
+* Problemas de testeabilidad, especialmente para las clases/métodos más complejos y acoplados.
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 3 - P03 - BROADLEAF
+
 
 
 
