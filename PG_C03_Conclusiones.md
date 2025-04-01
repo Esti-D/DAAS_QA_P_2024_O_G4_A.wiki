@@ -67,9 +67,9 @@ clase: CBO, DIT, LCOM5, NLM, NLPM, NM, NOC, NPM, RFC,WNC; método: McCC; package
 
 métrica | CBO | DIT | LCOM5 | NLM | NLPM | NM | NOC | NPM | RFC |  WMC | McCC | TLLOC | 
 --------|-----|-----|-------|-----|------|----|-----|-----|-----|------|------|-------|
-fuera rango | 64% | 10% | 7%| 38% | 43%  |31% | 5%  | 38% | 43% | 17%  | 6%   | 100%  |
+fuera rango | 64% | 10% | 7%| 38% | 43%  |31% | 5%  | 38% | 43% | 17%  | 6%   | 30%  |
 
-* TLLOC: El 100% de los componentes tienen líneas de código fuera de los umbrales. Lo que puede indicar que todos los componentes son excesivamente grandes.
+* TLLOC: El 30% de los componentes tienen líneas de código fuera de los umbrales. Lo que puede indicar que todos los componentes son excesivamente grandes.
 * CBO: El 64% de los componentes tienen un acoplamiento entre objetos (CBO) fuera del umbral. Esto significa que una gran parte del proyecto tiene clases fuertemente acopladas, lo que puede dificultar la reutilización y el mantenimiento.
 * RFC: El 43% de los componentes tienen un RFC fuera de rango, lo que indica que una parte significativa del sistema tiene clases con demasiadas responsabilidades.
 * NLPM: Un 43% de los componentes tienen un número elevado de parámetros en sus métodos (NLPM), lo cual podría dificultar la comprensión y reutilización del código.   
