@@ -55,8 +55,25 @@ Este perfil de métricas sugiere un sistema con:
 * Problemas de testeabilidad, especialmente para las clases/métodos más complejos y acoplados.
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 3 - P03 - BROADLEAF
+En lo que respecta al proyecto BroalLeaf, a continuación se muestra el porcentaje de componentes anómalos detectados:
+métrica     | CBO | DIT | LCOM5 | NLM | NLPM | NM | NOC | NPM | RFC |  WMC | McCC | TLLOC | 
+------------|-----|-----|-------|-----|------|----|-----|-----|-----|------|------|-------|
+fuera rango | 21% | 19% | 22%   | 33% | 33%  |33% | 6%  | 35% | 33% | 35%  | 35%  | 50%   |
 
+Como consecuencia del análisis realizado, se obtienen las siguientes componentes anómalos de mayor a menor desviación:
+* TLLOC: El 50% de los componentes presenta una desviación respecto la métrica TLLOC, es decir, el 50% de las clases tienen una cantidad de líneas de código fuera de los umbrales, lo cual puede dificultar su comprensión y mantenimiento.
+* McCC: El 35% de los componentes presenta una complejidad ciclomática fuera de los umbrales, lo que supone que pueden ser más díficiles de probar y de mantener.
+* WMC: El 35% de los componentes presenta una complejidad de clase elevado lo que podría indicar que esas clases tienen una cantidad significativa de métodos con alta complejidad, lo que podría dificultar su mantenimiento.
+* NPM: El 35% de los componentes presenta una elevado número de métodos por clase lo que indica que hay clases con muchos métodos y ello también dificulta el mantenimiento.
+* RFC: El 33% de los componentes presenta una alta complejidad en términos de llamadas a otros métodos aumentando con ello el grado de acomplamiento, lo que indica que hay muchas dependencias entre calses y ello también dificulta su mantenimiento.
+* NM, NLPM y NLM: las 3 medidas presentan 33% de componentes fuera de los umbrales revelando un elevado número de métodos que puede ser un indicador de una elevada complejdad en la clase.
+* LCOM5: El 22% de los componentes presenta una baja cohesión lo que significa que sus métodos no están bien relacionados entre sí.
+* CBO: El 21% de los componentes presenta un acoplamiento mayor que el umbral, lo que indica que estas clases están más interconectadas con otras clases y ello puede dificultar el mantenimiento.
+* DIT: El 19% de los componentes presenta una profundidad de herencia mayor que el umbral, lo que puede indicar una jerarquía de herencia más compleja debido a jerarquías profundas dificultando la reutilización y las pruebas.
+* NOC: El 6% de los componentes presenta un número elevado de subclases, pero la desviación resulta pequeña, lo que sugiere que la mayoría de las clases no tienen un número excesivo de subclases. Esto es generalmente positivo, ya que indica que la jerarquía de clases no está excesivamente ramificada.
 
+A la vista de los diferentes medidas, se puede concluir que Los altos porcentajes en métricas como WMC (35%), RFC (33%), LCOM5 (22%) y McCC (20%) indican problemas relacionados con la complejidad, cohesión y tamaño del código. Y justamente estas anomalías pueden dificultar la mantenibilidad del proyecto. Por otro lado, el alto porcentaje en TLLLOC (50%) muestra que muchas entidades son demasiado grandes y ello puede ser indicativo de un código monolítico o mal estructurado. Mientras que métricas como CBO (21%) y DIT (19%) sugieren problemas relacionados con el acoplamiento y la herencia y ello podría requerir una revisión del diseño para reducir dependencias y simplificar la jerarquía.
+Y en lo que resepcta a las métricas relativas a los casos anómalos relativos al número de métodos, sugieren que hay clases con un número elevado de atributos y métodos públicos, lo que puede indicar problemas de encapsulamiento.
 
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 4 - P04 - APLICACION DE ENCUESTAS
