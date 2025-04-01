@@ -61,12 +61,12 @@ métrica     | CBO | DIT | LCOM5 | NLM | NLPM | NM | NOC | NPM | RFC |  WMC | Mc
 fuera rango | 21% | 19% | 22%   | 33% | 33%  |33% | 6%  | 35% | 33% | 35%  | 35%  | 50%   |
 
 Como consecuencia del análisis realizado, se obtienen los siguientes componentes anómalos de mayor a menor desviación:
-* TLLOC: El 50% de los componentes presenta una desviación respecto la métrica TLLOC, es decir, el 50% de las clases tienen una cantidad de líneas de código fuera de los umbrales, lo cual puede dificultar su comprensión y mantenimiento.
+* TLLOC: El 50% de los componentes presenta una desviación respecto a los umbrales, lo que significa que esas clases tienen una cantidad de líneas de código fuera de los umbrales, y ello puede dificultar su comprensión y mantenimiento.
 * McCC: El 35% de los componentes presenta una complejidad ciclomática fuera de los umbrales, lo que supone que pueden ser más difíciles de probar y de mantener.
 * WMC: El 35% de los componentes presenta una complejidad de clase elevado lo que podría indicar que esas clases tienen una cantidad significativa de métodos con alta complejidad, lo que podría dificultar su mantenimiento.
 * NPM: El 35% de los componentes presenta una elevado número de métodos por clase lo que indica que hay clases con muchos métodos y ello también dificulta el mantenimiento.
 * RFC: El 33% de los componentes presenta una alta complejidad en términos de llamadas a otros métodos aumentando con ello el grado de acoplamiento, lo que indica que hay muchas dependencias entre clases y ello también dificulta su mantenimiento.
-* NM, NLPM y NLM: las 3 medidas presentan 33% de componentes fuera de los umbrales revelando un elevado número de métodos que puede ser un indicador de una elevada complejidad en la clase.
+* NM / NLPM / NLM: las 3 medidas presentan 33% de componentes fuera de los umbrales revelando un elevado número de métodos que puede ser un indicador de una elevada complejidad en la clase.
 * LCOM5: El 22% de los componentes presenta una baja cohesión lo que significa que sus métodos no están bien relacionados entre sí.
 * CBO: El 21% de los componentes presenta un acoplamiento mayor que el umbral, lo que indica que estas clases están más interconectadas con otras clases y ello puede dificultar el mantenimiento.
 * DIT: El 19% de los componentes presenta una profundidad de herencia mayor que el umbral, lo que puede indicar una jerarquía de herencia más compleja debido a jerarquías profundas dificultando la reutilización y las pruebas.
