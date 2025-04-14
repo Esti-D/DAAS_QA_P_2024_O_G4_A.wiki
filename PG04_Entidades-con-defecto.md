@@ -24,14 +24,16 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos dentro de clases- Medibles**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1     |   C2    |                C3                 |    C4    |          C5             |    C6    |
+|------------|---------|-----------------------------------|----------|-------------------------|----------|
+| God Class  |  clase  | TranslationServiceImpl            | 52-594   | NLOC - WMC              |  inCode  |
+| God Class  |  clase  | DirectCopyClassTransformer        | 75-1033  | NLOC - WMC              |  inCode  |
+| God Class  |  clase  | SparseTranslationOverrideStrategy | 87-359   | NLOC - WMC              |  inCode  |
+| God Class  |  clase  | TransactionLifecycleMonitor       | 137-545  | NLOC - WMC - NOM - NOA  |  inCode  |
+| God Class  |  clase  | MultiTenantCopyContext            |  44-388  | NLOC - WMC - NOM        |  inCode  |
+| God Class  |  clase  | TranslationDaoImpl                |  51-345  | NLOC - WMC              |  inCode  |
+
+Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15) 
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
@@ -73,14 +75,14 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos entre clases - Datos**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|Data class  | Clase     |org.broadleafcommerce.common.web.resource.resolver.BroadleafResourceResolverOrder|35-51|InCode Qualitative Metrics: Encapsulation (many public attributes), Cohesion (weak). InCode Severity: 2.|Detectado por InCode|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1     |   C2    |             C3               |    C4    |                         C5                                                 |   C6  |
+|------------|---------|------------------------------|----------|----------------------------------------------------------------------------|-------|
+|Data class  | Clase   |BroadleafResourceResolverOrder|   35-51  |Encapsulation (many public attributes), Cohesion (weak). InCode Severity: 2.| InCode|
+|            |         |                              |          |                                                                            |       |
+|            |         |                              |          |                                                                            |       |
+|            |         |                              |          |                                                                            |       |
+|            |         |                              |          |                                                                            |       |
+|            |         |                              |          |                                                                            |       |
 
 
 **Defectos entre clases – Herencia**
