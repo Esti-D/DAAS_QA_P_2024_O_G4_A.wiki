@@ -75,7 +75,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|Data class  | Clase     |org.broadleafcommerce.common.web.resource.resolver.BroadleafResourceResolverOrder|35-51|InCode Qualitative Metrics: Encapsulation (many public attributes), Cohesion (weak). InCode Severity: 2.|Detectado por InCode|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
