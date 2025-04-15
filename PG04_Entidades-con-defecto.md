@@ -9,15 +9,15 @@ C4: Rango de líneas de código donde aparece e hiperenlace al código fuente de
 C5: Conjunto de métricas e intervalos utilizados para su identificación si existen.
 C6: Otras consultas aplicadas para la detección.
 
-### Paquetes con defectos
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+### Paquetes con defectos 
+|              C1              |   C2    |     C3                            |    C4    |                   C5              |   C6   |
+|------------------------------|---------|-----------------------------------|----------|-----------------------------------|--------|
+|  God Class / Data Clumps     | paquete | common.util                       |          |  Multiples God Class y Data Clumps| PMD    |
+|  Data Class /Feature Envy    | paquete | common.web                        |          |  Elevada presencia D.C y F.E      | inCode |
+|  Speculative g. / Overengin. | paquete | common.extensibility.context.merge|          |  Metodos no usados                | PMD    |
+|  Dead code / Abstraction     | paquete | common.resource.service           |          |  Clases Dead code                 | PMD    |
+|  External Duplication        | paquete | common.copy                       |          |  Codigo duplicado                 | manual |
+|  Complex Hierarchies         | paquete | common.persistence                |          |  violaciones acoplamiento         | PMD    |
                          
 ### Clases con defectos
 
@@ -37,14 +37,14 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|           C1           |   C2   |                 C3                   |   C4   |     C5        |   C6   |
+|------------------------|--------|--------------------------------------|--------|---------------|--------|
+| Speculative Generality | Clase  | BroadleafResourceResolverOrder       | 35-51  | NLOC NOA NOM  | inCode |
+| Dead Code              | Clase  | MergeManager                         | 50-150 | NLOC NOM      | PMD    |
+| Speculative Generality | Clase  | NullHandler                          | 20-45  | NLOC NOM      | manual |
+| Unnecessary Abstration | Clase  | ProductExtensionHander               | 30-80  | NLOC NOM      | PMD    |
+| Overengineering        | Clase  | AbstractBroadleafwebRequestProcessor | 40-120 | NLOC NOM      | manual |
+| Speculative Generality | Clase  | FileServiceExtensionHardler          | 20-70  | NLOC NOM      | PMD    |
 
 
 
