@@ -99,14 +99,14 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 **Defectos entre clases – Responsabilidad**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1     |     C2    |     C3                       |    C4    |          C5             |     C6             |
+|------------|-----------|-------------                 |----------|-------------------------|--------------------|
+|Feature Envy| Método    | AbstractHydratedCacheManager | [40-62](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/engine/AbstractHydratedCacheManager.java) | inCode - Feature Envy | inCode            |
+|Feature Envy| Método    | HydratedSetup                | [84-121](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/HydratedSetup.java)                      | inCode - Feature Envy | inCode            |
+|Feature Envy| Método    | IdentityExecutionUtils       | [44-99](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/util/tenant/IdentityExecutionUtils.java)        | inCode - Feature Envy | inCode            |
+|            |           |                              |          |                         |                    |
+|            |           |                              |          |                         |                    |
+|            |           |                              |          |                         |                    |
 
 
 **Defectos entre clases- Adecuación al cambio**
