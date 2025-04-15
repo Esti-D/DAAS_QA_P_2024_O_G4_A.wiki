@@ -12,12 +12,12 @@ C6: Otras consultas aplicadas para la detección.
 ### Paquetes con defectos 
 |              C1              |   C2    |     C3                            |    C4    |                   C5              |   C6   |
 |------------------------------|---------|-----------------------------------|----------|-----------------------------------|--------|
-|  God Class / Data Clumps     | paquete | common.util                       |          |  Multiples God Class y Data Clumps| PMD    |
-|  Data Class /Feature Envy    | paquete | common.web                        |          |  Elevada presencia D.C y F.E      | inCode |
-|  Speculative g. / Overengin. | paquete | common.extensibility.context.merge|          |  Metodos no usados                | PMD    |
-|  Dead code / Abstraction     | paquete | common.resource.service           |          |  Clases Dead code                 | PMD    |
-|  External Duplication        | paquete | common.copy                       |          |  Codigo duplicado                 | manual |
-|  Complex Hierarchies         | paquete | common.persistence                |          |  violaciones acoplamiento         | PMD    |
+|  God Class / Data Clumps     | paquete | common.util                       | [util](https://github.com/BroadleafCommerce/BroadleafCommerce/tree/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/util) |  Multiples God Class y Data Clumps| PMD    |
+|  Data Class /Feature Envy    | paquete | common.web                        | [web](https://github.com/BroadleafCommerce/BroadleafCommerce/tree/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web)|  Elevada presencia D.C y F.E      | inCode |
+|  Speculative g. / Overengin. | paquete | common.extensibility.context.merge| [merge](https://github.com/BroadleafCommerce/BroadleafCommerce/tree/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/context/merge)|  Metodos no usados                | PMD    |
+|  Dead code / Abstraction     | paquete | common.resource.service           | [service](https://github.com/BroadleafCommerce/BroadleafCommerce/tree/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/resource/service)|  Clases Dead code                 | PMD    |
+|  External Duplication        | paquete | common.copy                       | [copy](https://github.com/BroadleafCommerce/BroadleafCommerce/tree/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/copy)|  Codigo duplicado                 | manual |
+|  Complex Hierarchies         | paquete | common.persistence                | [persistence](https://github.com/BroadleafCommerce/BroadleafCommerce/tree/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/persistence)|  violaciones acoplamiento         | PMD    |
                          
 ### Clases con defectos
 
