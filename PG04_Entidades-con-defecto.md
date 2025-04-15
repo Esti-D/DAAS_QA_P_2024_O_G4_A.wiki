@@ -26,12 +26,12 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |   C2    |                C3                 |    C4    |          C5             |    C6    |
 |------------|---------|-----------------------------------|----------|-------------------------|----------|
-| God Class  |  clase  | TranslationServiceImpl            | 52-594   | NLOC - WMC              |  inCode  |
-| God Class  |  clase  | DirectCopyClassTransformer        | 75-1033  | NLOC - WMC              |  inCode  |
-| God Class  |  clase  | SparseTranslationOverrideStrategy | 87-359   | NLOC - WMC              |  inCode  |
-| God Class  |  clase  | TransactionLifecycleMonitor       | 137-545  | NLOC - WMC - NOM - NOA  |  inCode  |
-| God Class  |  clase  | MultiTenantCopyContext            |  44-388  | NLOC - WMC - NOM        |  inCode  |
-| God Class  |  clase  | TranslationDaoImpl                |  51-345  | NLOC - WMC              |  inCode  |
+| God Class  |  clase  | TranslationServiceImpl            | [52-594](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/TranslationServiceImpl.java) | NLOC - WMC              |  inCode  |
+| God Class  |  clase  | DirectCopyClassTransformer        | [75-1033](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/jpa/copy/DirectCopyClassTransformer.java) | NLOC - WMC              |  inCode  |
+| God Class  |  clase  | SparseTranslationOverrideStrategy | [87-359](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/SparseTranslationOverrideStrategy.java) | NLOC - WMC              |  inCode  |
+| God Class  |  clase  | TransactionLifecycleMonitor       | [137-54](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/persistence/transaction/TransactionLifecycleMonitor.java) | NLOC - WMC - NOM - NOA  |  inCode  |
+| God Class  |  clase  | MultiTenantCopyContext            | [44-388](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/copy/MultiTenantCopyContext.java) | NLOC - WMC - NOM        |  inCode  |
+| God Class  |  clase  | TranslationDaoImpl                | [51-345](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/dao/TranslationDaoImpl.java) | NLOC - WMC              |  inCode  |
 
 Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15) 
 
@@ -39,11 +39,11 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 |           C1           |   C2   |                 C3                   |   C4   |     C5        |   C6   |
 |------------------------|--------|--------------------------------------|--------|---------------|--------|
-| Speculative Generality | Clase  | BroadleafResourceResolverOrder       | 35-51  | NLOC NOA NOM  | inCode |
-| Dead Code              | Clase  | MergeManager                         | 50-150 | NLOC NOM      | PMD    |
+| Speculative Generality | Clase  | [BroadleafResourceResolverOrder](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/resource/resolver/BroadleafResourceResolverOrder.java) | 35-51  | NLOC NOA NOM  | inCode |
+| Dead Code              | Clase  | [MergeManager](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/context/merge/MergeManager.java) | 50-150 | NLOC NOM      | PMD    |
 | Speculative Generality | Clase  | NullHandler                          | 20-45  | NLOC NOM      | manual |
 | Unnecessary Abstration | Clase  | ProductExtensionHander               | 30-80  | NLOC NOM      | PMD    |
-| Overengineering        | Clase  | AbstractBroadleafwebRequestProcessor | 40-120 | NLOC NOM      | manual |
+| Overengineering        | Clase  | [AbstractBroadleafwebRequestProcessor](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/AbstractBroadleafWebRequestProcessor.java)  | 40-120 | NLOC NOM      | manual |
 | Speculative Generality | Clase  | FileServiceExtensionHardler          | 20-70  | NLOC NOM      | PMD    |
 
 
