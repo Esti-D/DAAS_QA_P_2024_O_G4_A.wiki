@@ -111,14 +111,14 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 **Defectos entre clases- Adecuación al cambio**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1                 |     C2    |     C3        |    C4    |          C5             |     C6             |
+|------------------------|-----------|---------------|----------|-------------------------|--------------------|
+|Change Divergent| Clase |DirectCopyClassTransformer |[DirectCopyClassTransformer](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/jpa/copy/DirectCopyClassTransformer.java) | ExcessiveImports, Coupoling Between Objects, God Class, Cyclomatic Complexity                   | PMD |
+|Change Divergent| Clase |TranslationDaoImpl         |[TranslationDaoImpl](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/dao/TranslationDaoImpl.java)                               | Coupoling Between Objects, God Class, Too Many Methods                                          | PMD |
+|Change Divergent| Clase |BroadleafRequestContext    |[BroadleafRequestContext](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/BroadleafRequestContext.java)                          | ExcessiveImports, Coupoling Between Objects, God Class, Cyclomatic Complexity, Too Many Methods | PMD |
+|                        |                           |             |          |                         |                    |
+|                        |                           |             |          |                         |                    |
+|                        |                           |             |          |                         |                    |
 
 
 **Defectos entre clases- Biblioteca de clases**
