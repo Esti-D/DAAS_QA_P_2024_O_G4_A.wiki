@@ -50,12 +50,12 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 **Defectos dentro de clases -  Duplicación**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1              |     C2    |              C3         |    C4    |          C5             |     C6             |
+|---------------------|-----------|-------------------------|----------|-------------------------|--------------------|
+|Duplicación externa  |  Clase    | MergeXmlConfigResource  | 128-153  |                         |           InCode   |
+|Duplicación externa  |  Clase    | MergeManager            | 350-378  |                         |           InCode   |
+|Sibling duplication  |  Clase    | doFilterInternalUnlessIgnored | 64-107  |                         |           InCode   |
+|Sibling duplication  |  Clase    | BroadleafRequestFilter  | 71-118   |                         |           InCode   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
