@@ -123,14 +123,14 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 **Defectos entre clases- Biblioteca de clases**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1                  |     C2   |     C3      |    C4    |          C5             |     C6             |
+|-------------------------|----------|-------------|----------|-------------------------|--------------------|
+|Incomplete Library Class | Clase    |BroadleafThemeResolverFilter |[BroadleafThemeResolverFilter](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/BroadleafThemeResolverFilter.java) |Sibling Duplication |Manual + inCode |
+|Incomplete Library Class | Clase    |BroadleafRequestFilter |[BroadleafRequestFilter](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/BroadleafRequestFilter.java)                   |Sibling Duplication |Manual + inCode |
+|                         |          |             |          |                         |                    |
+|                         |          |             |          |                         |                    |
+|                         |          |             |          |                         |                    |
+|                         |          |             |          |                         |                    |
 
 
 
