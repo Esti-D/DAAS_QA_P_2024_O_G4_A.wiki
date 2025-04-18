@@ -57,7 +57,7 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 |Sibling duplication  |  Clase    | doFilterInternalUnlessIgnored | [64-107](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/BroadleafThemeResolver.java)  |                         |           InCode   |
 |Sibling duplication  |  Clase    | BroadleafRequestFilter  | [71-118](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/BroadleafRequestFilter.java)   |                         |           InCode   |
 | Duplicación interna |   Clase   |EhcacheHydratedCacheJcacheEventListener|   [39-71](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/engine/EhcacheHydratedCacheJcacheEventListener.java)       |                         |        PMD      |
-| Duplicación interna |   Clase   | EhcacheHydratedCacheJcacheEventListener |    [39-71](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/engine/BigMemoryHydratedCacheJcacheEventListener.java)      |                         |          PMD         |
+| Duplicación interna |   Clase   | BigMemoryHydratedCacheJcacheEventListener|    [39-71](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/engine/BigMemoryHydratedCacheJcacheEventListener.java)      |                         |          PMD         |
 
 
 
