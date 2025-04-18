@@ -52,12 +52,12 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 |     C1              |     C2    |              C3         |    C4    |          C5             |     C6             |
 |---------------------|-----------|-------------------------|----------|-------------------------|--------------------|
-|Duplicación externa  |  Clase    | MergeXmlConfigResource  | 128-153  |                         |           InCode   |
-|Duplicación externa  |  Clase    | MergeManager            | 350-378  |                         |           InCode   |
-|Sibling duplication  |  Clase    | doFilterInternalUnlessIgnored | 64-107  |                         |           InCode   |
-|Sibling duplication  |  Clase    | BroadleafRequestFilter  | 71-118   |                         |           InCode   |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Duplicación externa  |  Clase    | MergeXmlConfigResource  | [128-153](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/context/merge/MergeXmlConfigResource.java9  |                         |           InCode   |
+|Duplicación externa  |  Clase    | MergeManager            | [350-378](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/context/merge/MergeManager.java)  |                         |           InCode   |
+|Sibling duplication  |  Clase    | doFilterInternalUnlessIgnored | [64-107](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/BroadleafThemeResolver.java)  |                         |           InCode   |
+|Sibling duplication  |  Clase    | BroadleafRequestFilter  | [71-118](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/BroadleafRequestFilter.java)   |                         |           InCode   |
+| Duplicación interna |   Clase   |EhcacheHydratedCacheJcacheEventListener|   [39-71](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/engine/EhcacheHydratedCacheJcacheEventListener.java)       |                         |        PMD      |
+| Duplicación interna |   Clase   | EhcacheHydratedCacheJcacheEventListener |    [39-71](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/engine/BigMemoryHydratedCacheJcacheEventListener.java)      |                         |          PMD         |
 
 
 
