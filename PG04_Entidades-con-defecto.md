@@ -65,7 +65,7 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 |     C1       |  C2   |     C3      |    C4    |          C5             |     C6             |
 |--------------|-------|-------------|----------|-------------------------|--------------------|
-| Special Case | Clase |  HydrationScanner  | [96-117](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/engine/HydrationScanner.java#L95) | Caso especual en el caso default | PMD + Manual |
+| Special Case | Clase |  HydrationScanner  | [96-117](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/cache/engine/HydrationScanner.java#L95) | Caso especial en el caso default | PMD + Manual |
 | Simulated Inheritance | Clase | AbstractMergeBeanPostProcessor | [212-236](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/context/merge/AbstractMergeBeanPostProcessor.java) | Comprobaciones que se pueden evitar con polimosfirmo y esto además evitaría duplicidad de código | Manual |
 | Simulated Inheritance | Clase | SLF4JSupportLoggerAdapter |   [117-132](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/logging/SLF4JSupportLoggerAdapter.java)  | Comprobaciones sobre un valor que se pueden evitar con polimosfirmo |  Manual |
 | Logica condicional demasiado complicada | Clase | TransactionLifecycleMonitor  | [255-288](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/persistence/transaction/TransactionLifecycleMonitor.java) | Switch exhaustivo con campo default | PMD |
@@ -89,12 +89,12 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Legado rechazado (Refused Bequest)| Clase | PropertyConfigurer  | [31-33](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/config/PropertyConfigurer.java) | Se hace override pero sin cambios en el comportamiento, añade complejidad innecesaria | PMD |
+| Lazy Class (Abstract Class Without Any methods) | Clase | AbstractSupportLoggerAdapter | [23-41](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/logging/AbstractSupportLoggerAdapter.java) | La clase es abstracta pero no tiene métodos, por lo tanto se podría convertir en clase concreta sin provocar cambios | PMD |
+| Lazy Class (Abstract Class Without Any methods) | Clase | OptionalEnterpriseSiteMapConfigurationSiteMapGeneratorConfigurationTemplate | [42-51](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/sitemap/domain/weave/OptionalEnterpriseSiteMapConfigurationSiteMapGeneratorConfigurationTemplate.java) | La clase es abstracta pero no tiene métodos, por lo tanto se podría convertir en clase concreta sin provocar cambios | PMD |
+| Intimidad inapropiada (Inappropriate Intimacy) | Clase | MultiTenantCopier | [248-249](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/copy/MultiTenantCopier.java) | Se accede directamente a los métodos internos de otro objeto repetidamente (Rompe la Law of Demeter) | PMD |
+| Lazy Class | Clase | Holder | [389-400](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/util/StreamingTransactionCapableUtil.java) | La clase no contiene suficiente funcionalidad | PMD + manual |
+| Lazy Class | Clase | TransactionContainer | [243-266](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/util/tenant/IdentityExecutionUtils.java) | La clase no contiene suficiente funcionalidad | PMD + manual |
 
 
 **Defectos entre clases – Responsabilidad**
