@@ -70,7 +70,7 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 | Simulated Inheritance | Clase | SLF4JSupportLoggerAdapter |   [117-132](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/logging/SLF4JSupportLoggerAdapter.java)  | Comprobaciones sobre un valor que se pueden evitar con polimosfirmo |  Manual |
 | Logica condicional demasiado complicada | Clase | TransactionLifecycleMonitor  | [255-288](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/persistence/transaction/TransactionLifecycleMonitor.java) | Switch exhaustivo con campo default | PMD |
 | Simulated Inheritance | Clase | SystemSupportLoggerAdapter | [180-201](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/logging/SystemSupportLoggerAdapter.java) |  Comprobaciones sobre un valor que se pueden evitar con polimosfirmo | Manual |
-| Null check | Clase | FileSystemResponseWrapper | Comprobación de estado null | [55](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/util/FileSystemResponseWrapper.java) | PMD + Manual |
+| Null check | Clase | FileSystemResponseWrapper | [55](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/util/FileSystemResponseWrapper.java)  | Comprobación de estado null| PMD + Manual |
 
 
 **Defectos entre clases - Datos**
