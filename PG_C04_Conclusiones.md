@@ -32,10 +32,11 @@ En cuanto a las técnicas de detección, hemos aplicado un enfoque combinado:
 * Inspección manual.
 
 Se ha evidenciado en la realización de dicha práctica lo importante que es la subjetividad en la detección de defectos.
-Las herramientas utilizadas, pueden generar lo que se conoce como "falsos positivos" en el caso de ContextVariablesNames  
+Las herramientas utilizadas, pueden generar lo que se conoce como "falsos positivos" en el caso de la clase ContextVariablesNames que salía marcada en InCode pero que no se ha reflejado en el resultado.
 
+Las revisiones manuales realizadas han sido fundamental para el filtrado tanto de falsos positivos como para evaluar la relevancia y severidad de los defectos encontrados en el contexto del trabajo así como para identificar falsos negativos que no son detectados por la herrameitnas.
 
-
+En definitiva, aunque las herramientas nos facilitan la labor de análisis, la evaluación manual de los resultados obtenidos sigue siendo esencial para llevar a cabo una correcta y precisa evaluación de la calidad del diseño del software
 
 ## Conclusión de general convergencia
 
