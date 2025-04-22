@@ -13,10 +13,11 @@ de los obtenidos después de realizar la práctica.</h2>
 <li> Requieren umbrales y combinaciones: Las métricas son indicativas cuando superan ciertos umbrales o se combinan de maneras específicas (WMC alto y LCOM bajo para God Class). A la hora de definir estos umbrales se requiere tener el conocimiento adecuado  y comprender su contexto.</li>
 <li> No Capturan la semántica o la intención: Las métricas no entienden qué hace el código o por qué se escribió así por lo que pueden producir falsos positivos</li>
 <li> Existen smells subjetivos o contextuales: Muchos defectos dependen del contexto, la intención, o son inherentemente difíciles de cuantificar con métricas simples por lo que requieren de la investigación manual.</li>
-</ul></p>
+</ul>
+</p>
 
 <p>Ejemplos:</p>
-
+<p>
 <ul>
 <li>
 Speculative Generality: Este defecto se refiere a código (métodos, clases, etc.) añadido "por si acaso" se necesita en el futuro. Requirió revisión manual para identificarlo de manera fiable en la práctica
@@ -42,12 +43,12 @@ relaciona con la detección de defectos de código?</h2>
 <li>Cobertura: No cubre tantos smells de código de bajo nivel o de buenas prácticas específicas como PMD </li>
 <li>Limitaciones de Licencia: Como hemos experimentado, las limitaciones de licencia nos pueden impedir acceder a los detalles finos necesarios para documentar todas las instancias detectadas, lo que afecta a su utilidad práctica ya que hay que ir analizando pequeños trozos del código que vamos a analizar</li>
 </ul>
+<p>
+<h2>• Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
+con la detección de defectos de código?</h2>
 
 
 
-</p>
-<p>• Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
-con la detección de defectos de código?</p>
 ## Conclusiones aplicaciones de identificación de defectos del grupo 4
 
 Nuestra experiencia en la detección de defectos de diseño en el proyecto utilizado "BroadleafCommerce", nos ha permitido extraer varias conclusiones que consideramos clave en relación con los resultados obtenidos en la evaluación, herramientas utilizadas, técnicas empleadas y la subjetividad inherente en todo el proceso.
