@@ -47,7 +47,22 @@ relaciona con la detección de defectos de código?</h2>
 <h2>• Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
 con la detección de defectos de código?</h2>
 
+<h3>Fortalezas:</h3>
+<ul>
+<li>Amplio catálogo de reglas: Tiene una gran colección de reglas configurables para detectar una enorme variedad de problemas/li>.
+<li>Una herramienta excelente para defectos de tamaño, complejidad y estructurales: Muy potente y directo para identificar Long Method, Long Parameter List, High Cyclomatic Complexity, Switch Statements, código no usado y violaciones estructurales como LawOfDemeter </li>
+<li>Personalización: Los rulesets son muy personalizables, permitiendo ajustar umbrales y activar/desactivar reglas específicas </li>
+<li>Detección de duplicación: L herramienta complementaria CPD es eficaz para encontrar bloques de código duplicados </li>
+<li>Integración en un IDE: El plugin de Eclipse proporciona retroalimentación instantánea y navegación fácil a las violaciones en el código fuente</li>
+<li>Justificación con regla explícita: Suele indicar qué regla se violó , y el valor métrico que causó la violación </li>
 
+<h3>Debilidades:
+<li>Es menos directa para ciertos design smells complejos: No obstante, puede detectarlos indirectamente a través de métricas o reglas específicas</li>
+<li>No etiqueta tantos design smells de alto nivel por su nombre como InCode.</li>
+<li>Requiere que se configure: con el objetivo de obtener el máximo valor debemos de entender los diferentes rulesets y configurar los umbrales según el proyecto dado que su configuración por defecto es muy genérica</li>
+<li>Dependencia de reglas definidas: Al final dado que las tiene preconfiguradas, solo detecta lo que sus reglas le dicen que busque, por lo un patrón de smell nuevo o no cubierto por sus reglas no será detectado.</li>
+<li>Necesita ser interpratada cuando hay combinacioness: Si que es verdad que proporciona métricas individuales pero requiere más análisis manual para combinar varias métricas y detectar smells complejos  a diferencia de InCode </li>
+<li>Fallo a la hora de mostrar resultados: No hemos conseguido que nos muestre los resultados a la primera como InCode sino que ha requerido de una navegación manual para encontrar los defectos</li> 
 
 ## Conclusiones aplicaciones de identificación de defectos del grupo 4
 
