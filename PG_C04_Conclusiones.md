@@ -1,97 +1,85 @@
-<h1> ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
-detección puede identificar falsos positivos en las entidades de código?</h1>
-<p>Sí que es objetiva, la identificación de defectos mediante el uso de reglas de detección es objetiva en su aplicación. La regla es, por lo tanto,  un algoritmo predefinido que se ejecuta de manera imparcial sobre el código buscando patrones específicos o comparando valores métricos con límites establecidos (como NLOC > 100, WMC > 40, baja cohesión, etc.). Si el código coincide con ese patrón o umbral, la regla lo marca. La herramienta no tiene opinión, simplemente aplica la lógica programada existiendo la posibilidad de detectar falsos positivos debido a dicha objetividad y a la falta de comprensión semántica o contextual. Bajo el punto de vista del algoritmo, el código puede cumplir formalmente el criterio de la regla, pero en su contexto particular puede que no represente un problema de diseño real, o incluso ser una solución aceptada idiomáticamente que depende de la interpretación manual.</p>
-<h2>• ¿Ayudan las métricas a localizar defectos de código?</h2>
+### ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de detección puede identificar falsos positivos en las entidades de código?
+La identificación de defectos mediante el uso de reglas de detección no es objetiva en su aplicación ya que las reglas pueden generar falsos positivos.  Es decir la herramienta inCode puede detectar un método “long method” y por tanto identificarlo como defecto, pero podría estar bien justificado su implementación y ser necesario. 
+### ¿Ayudan las métricas a localizar defectos de código?
+Claramente sí, tal y como hemos visto en la práctica, las métricas de código son de gran ayuda para localizar defectos de código. Las distintas métricas (NLOC, WMC, LCOM, NOA, NP, VG/CC, CBO, etc.) nos permiten cuantificar propiedades estructurales del código (tamaño, complejidad, cohesión, acoplamiento) pero deben ser interpretadas junto con un análisis más profundo. Aunque ayudan, no siempre detecta defectos lógicos ya que no pueden identificar errores de implementación o un mal diseño.
+Las métricas con útiles, pero no tienen un 100% de efectividad, deben ser complementadas con una revisión manual.
+### ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
+No, lo cierto es que no todos los defectos de código pueden ser localizados o detectados de manera fiable utilizando únicamente las métricas. 
+Requieren umbrales y combinaciones: Las métricas indican defectos cuando superan ciertos umbrales o se combinan de manera específica (por ejemplo, WMC alto y LCOM bajo para una God Class). Definir estos umbrales requiere conocimiento y comprensión del contexto.
 
-<p>Claramente sí, tal y como hemos visto en la práctica, las métricas de código son de gran ayuda para localizar defectos de código. Las distintas métricas (NLOC, WMC, LCOM, NOA, NP, VG/CC, CBO, etc.) nos permiten cuantificar propiedades estructurales del código (tamaño, complejidad, cohesión, acoplamiento).
+No capturan semántica o intención: Las métricas no entienden qué hace el código ni por qué se escribió de una forma determinada, lo que puede generar falsos positivos.
+Smells subjetivos o contextuales: Muchos defectos dependen del contexto o la intención del desarrollador, y son difíciles de cuantificar con métricas simples, por lo que requieren una revisión manual.
 
-Al llevar cabo el análisis de métodos o clases con valores métricos anómalos (NLOC muy alto en un método, LCOM bajo en una clase, CBO alto en una clase), las métricas actúan como indicadores y nos dan pistas. Estas métricas nos señalan las partes del código que, por su estructura, tienen una mayor probabilidad de contener defectos de diseño o de ser difíciles de mantener. La Tabla 1 del Anexo PDF confirma explícitamente esta relación para muchos de los smells de Fowler (corr = 1 o 2 para muchos defectos Medibles, de Datos o Responsabilidad). Las métricas no son el defecto en sí, pero dirigen nuestra atención a las zonas donde es más probable que encontremos, tras una revisión más profunda, un Long Method, una God Class, una Data Class, Feature Envy, etc tal y como hemos procedido en la práctica realizada.</p>
-<h2>• ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo
-de los obtenidos después de realizar la práctica.</h2>
-<p>No, lo cierto es que no todos los defectos de código pueden ser localizados o detectados de manera fiable utilizando únicamente las métricas. Es indudablemente cierto que las métricas son una herramienta poderosa pero tienen limitaciones:
-<ul>
-<li> Requieren umbrales y combinaciones: Las métricas son indicativas cuando superan ciertos umbrales o se combinan de maneras específicas (WMC alto y LCOM bajo para God Class). A la hora de definir estos umbrales se requiere tener el conocimiento adecuado  y comprender su contexto.</li>
-<li> No Capturan la semántica o la intención: Las métricas no entienden qué hace el código o por qué se escribió así por lo que pueden producir falsos positivos</li>
-<li> Existen smells subjetivos o contextuales: Muchos defectos dependen del contexto, la intención, o son inherentemente difíciles de cuantificar con métricas simples por lo que requieren de la investigación manual.</li>
-</ul>
-</p>
+Ejemplos:
+* Speculative Generality: Este defecto se refiere a código (métodos, clases, etc.) añadido "por si acaso" se necesita en el futuro. Requirió revisión manual para identificarlo de manera fiable en la práctica
+* Incomplete Library Class: Este defecto surge de la falta de funcionalidad en una biblioteca externa. No hay una métrica sobre el código que directamente y por sí sola nos diga que la biblioteca en cuestión está incompleta. Se detecta infiriéndolo a partir de como duplicación o Feature Envy, que sí tienen métricas, pero la métrica solo señalo el síntoma, no la causa raíz externa por lo que requirió análisis manual y de contexto.
+* Commentarios: Detectar excesivos comentarios es algo puramente cualitativo que ninguna métrica puede medir. Se detecta por inspección manual.
 
-<p>Ejemplos:</p>
-<p>
-<ul>
-<li>
-Speculative Generality: Este defecto se refiere a código (métodos, clases, etc.) añadido "por si acaso" se necesita en el futuro. Requirió revisión manual para identificarlo de manera fiable en la práctica
-</li>
-<li>
-Incomplete Library Class: Este defecto surge de la falta de funcionalidad en una biblioteca externa. No hay una métrica sobre el código que directamente y por sí sola nos diga que la biblioteca en cuestión está incompleta. Se detecta infiriéndolo a partir de como duplicación o Feature Envy, que sí tienen métricas, pero la métrica solo señalo el síntoma, no la causa raíz externa por lo que requirió análisis manual y de contexto.
-</li>
-<li>Commentarios: Detectar excesivos comentarios es algo puramente cualitativo que ninguna métrica puede medir. Se detecta por inspección manual.</li>
-<h2>• Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad
-relaciona con la detección de defectos de código?</h2>
-<h3>Fortalezas:</h3>
-<ul>
-<li>Detección de design dmells complejos: Su mayor fortaleza es identificar y etiquetar directamente design smells de alto nivel como Data Class, God Class, Schizophrenic class, Feature Envy, Data Clumps y distintos tipos de Duplicación (Internal, External, Sibling).</li>
-<li>Visión agregada: Proporciona una visión general numérica excelente (Overview Pyramid), útil para entender la prevalencia global de diferentes tipos de problemas en un sistema grande.</li>
-<li>Justificación del smell: Para cada instancia, dauna explicación de por qué considera que es ese smell, refiriéndose a patrones estructurales.</li>
-<li>Severidad: La severidad asociada a cada detección ayuda a priorizar la revisión </li>
-</ul>
-<h3>Debilidades:</h3>
-<ul>
-<li>Limitaciones en el detalle métrico: No suele mostrar los valores numéricos de las métricas que usó para la detección para cada instancia, haciendo difícil validarla puramente por métricas, para ello sería necesario usar SourceMeter/RefactorIT.</li>
-<li> Las reglas son  menos transparentes o configurables: Comparandola con PMD, la forma que utiliza para llegar a sus conclusiones son menos transparentes o menos configurables.</li>
-<li>Falsos positivos: Es una herramienta susceptible a mostrar falsos positivos debido a que no llega a comprender completamente el contexto o la intención arquitectónica.</li>
-<li>Cobertura: No cubre tantos smells de código de bajo nivel o de buenas prácticas específicas como PMD </li>
-<li>Limitaciones de Licencia: Como hemos experimentado, las limitaciones de licencia nos pueden impedir acceder a los detalles finos necesarios para documentar todas las instancias detectadas, lo que afecta a su utilidad práctica ya que hay que ir analizando pequeños trozos del código que vamos a analizar</li>
-</ul>
-<p>
-<h2>• Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
-con la detección de defectos de código?</h2>
+### Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
-<h3>Fortalezas:</h3>
-<ul>
-<li>Amplio catálogo de reglas: Tiene una gran colección de reglas configurables para detectar una enorme variedad de problemas/li>.
-<li>Una herramienta excelente para defectos de tamaño, complejidad y estructurales: Muy potente y directo para identificar Long Method, Long Parameter List, High Cyclomatic Complexity, Switch Statements, código no usado y violaciones estructurales como LawOfDemeter </li>
-<li>Personalización: Los rulesets son muy personalizables, permitiendo ajustar umbrales y activar/desactivar reglas específicas </li>
-<li>Detección de duplicación: L herramienta complementaria CPD es eficaz para encontrar bloques de código duplicados </li>
-<li>Integración en un IDE: El plugin de Eclipse proporciona retroalimentación instantánea y navegación fácil a las violaciones en el código fuente</li>
-<li>Justificación con regla explícita: Suele indicar qué regla se violó , y el valor métrico que causó la violación </li>
+**Fortalezas:**
 
-<h3>Debilidades:
-<li>Es menos directa para ciertos design smells complejos: No obstante, puede detectarlos indirectamente a través de métricas o reglas específicas</li>
-<li>No etiqueta tantos design smells de alto nivel por su nombre como InCode.</li>
-<li>Requiere que se configure: con el objetivo de obtener el máximo valor debemos de entender los diferentes rulesets y configurar los umbrales según el proyecto dado que su configuración por defecto es muy genérica</li>
-<li>Dependencia de reglas definidas: Al final dado que las tiene preconfiguradas, solo detecta lo que sus reglas le dicen que busque, por lo un patrón de smell nuevo o no cubierto por sus reglas no será detectado.</li>
-<li>Necesita ser interpratada cuando hay combinacioness: Si que es verdad que proporciona métricas individuales pero requiere más análisis manual para combinar varias métricas y detectar smells complejos  a diferencia de InCode </li>
-<li>Fallo a la hora de mostrar resultados: No hemos conseguido que nos muestre los resultados a la primera como InCode sino que ha requerido de una navegación manual para encontrar los defectos</li> 
+* Detección de design dmells complejos: Su mayor fortaleza es identificar y etiquetar directamente design smells de alto nivel como Data Class, God Class, Schizophrenic class, Feature Envy, Data Clumps y distintos tipos de Duplicación (Internal, External, Sibling).
+* Visión agregada: Proporciona una visión general numérica excelente (Overview Pyramid), útil para entender la prevalencia global de diferentes tipos de problemas en un sistema grande.
+* Justificación del smell: Para cada instancia, ofrece una justificación detallada de por qué considera que corresponde a un smell en particular.
+*  Severidad: La severidad asociada a cada detección ayuda a priorizar la revisión.
 
-## Conclusiones aplicaciones de identificación de defectos del grupo 4
+**Debilidades:**
 
-Nuestra experiencia en la detección de defectos de diseño en el proyecto utilizado "BroadleafCommerce", nos ha permitido extraer varias conclusiones que consideramos clave en relación con los resultados obtenidos en la evaluación, herramientas utilizadas, técnicas empleadas y la subjetividad inherente en todo el proceso.
+* Limitaciones en el detalle métrico: No muestra los valores numéricos de las métricas que usa para para la detección para cada instancia, haciendo que sea difícil validar puramente en función de las métricas, por ello se requiere el uso de herramientas como  SourceMeter/RefactorIT.
+* Las reglas son menos transparentes o configurables: Comparativamente con PMD, la forma que utiliza las reglas para llegar a sus conclusiones son menos transparentes o menos configurables.
+* Falsos positivos: Es una herramienta susceptible a mostrar falsos positivos debido a que su configuración no abarca excepciones o situaciones fuera de los parámetros.
+* Cobertura: No cubre tantos smells de código de bajo nivel o de buenas prácticas específicas como PMD 
+* Limitaciones de Licencia: Como hemos experimentado, las limitaciones de licencia nos pueden impedir acceder a los detalles finos necesarios para documentar todas las instancias detectadas, lo que afecta a su utilidad práctica ya que se deber ir analizando pequeños trozos del código de forma individual, lo que puede ser ineficiente.
 
-Los resultados de la evaluación, centrada principalmente en el módulo common, ha revelado una presencia notable de defectos, identificando una cantidad significattiva de Data CLass mediante InCode. También se ha detectado God Class.
+### Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
+**Fortalezas:**
+* Amplio catálogo de reglas: Tiene una gran colección de reglas configurables para detectar una enorme variedad de problemas.
+* Excelente detección de defectos de tamaño, complejidad y estructurales: Muy potente y directo para identificar Long Method, Long Parameter List, High Cyclomatic Complexity, Switch Statements, código no usado y violaciones estructurales como LawOfDemeter.
+* Personalización: Los “rule sets” son muy personalizables, permitiendo ajustar umbrales y activar/desactivar reglas específicas. 
+* Detección de duplicación: La herramienta complementaria CPD es eficaz para encontrar bloques de código duplicados.
+* Integración en un IDE: El plugin de Eclipse proporciona retroalimentación instantánea y navegación fácil a las violaciones en el código fuente.
+* Justificación con regla explícita: ofrece información clara sobre qué regla se ha violado , y el valor métrico que causó la violación.
+ 
+**Debilidades:**
+* Es menos directa para ciertos design smells complejos: No obstante, puede detectarlos indirectamente a través de métricas o reglas específicas
+* No etiqueta tantos design smells de alto nivel por su nombre como InCode.
+* Requiere que se configure: con el objetivo de obtener el máximo valor debemos de entender los diferentes “rulesets” y configurar los umbrales según las características del proyecto ya que su configuración por defecto es muy genérica.
+* Dependencia de reglas definidas: PMD identifica los defectos que sus reglas preconfiguradas detectan, por lo que un patrón nuevo o no cubierto por sus reglas no será detectado. 
+* Necesita interpretación al combinar métricas: Cuando se trata de smells complejos requiere de un análisis mayor para combinar varias métricas y llegar a conclusiones sobre el defecto a diferencia de InCode. 
+* Fallo a la hora de mostrar resultados: A diferencia de inCode, PDM requiere una mayor navegación manual para encontrar los defectos detectados, lo que puede resultar menos eficiente. 
+ 
+## Conclusiones generales del grupo
 
-Existen Long Method y otros con alta complejidad ciclomática CC, que han sido marcados con PMD. Se detectan problemas de duplicación, violación de Middle Man y casos de Lazy Class identificados manualmente y con PMD.
+Nuestra experiencia en la detección de defectos de diseño en el proyecto utilizado "BroadleafCommerce" modulo “common”, nos ha permitido extraer varias conclusiones que consideramos clave en relación con los resultados obtenidos en la evaluación, herramientas utilizadas, técnicas empleadas y la subjetividad inherente en todo el proceso.
+
+**1.	Los resultados de la evaluación.**
+La evaluación centrada en el módulo common, ha revelado una presencia significativa de defectos, tales como:
+* Data Class mediante InCode. 
+* God Class y Long Method marcados en PMD.
+* Alta complejidad ciclomática CC, que han sido marcados con PMD.
+* Problemas de duplicación, violación de Middle Man y Lazy Class identificados manualmente y con PMD.
 
 Estos descubrimientos nos han indicado áreas concretas de deuda técnica en dicho proyecto que se relación con encapsulación, cohesión, complejidad y responsabilidad que podrían tener un impacto importante en la mantenibilidad del proyecto a largo plazo.
 
-Para llevar a cabo el trabajo se han utilizado diferentes herramientas InCode, que ha demostrado ser eficaz para detectar Data Class, God Class y Feature Entry. PMD (Eclipse Plugin) nos ha dado información sobre Long Method, Long Parameter List, CC, código muerto y violaciones estructurales (Middle Man).
+**2.	Herramientas utilizadas.**
+Durante el proceso, empleamos varias herramientas:
+* Incode, ha resultado eficaz en la detección de Data Class, God Class y Feature envy.
+* PMD ha proporcionado información clave sobre Long Method, Long Parameteer List, alta complejidad ciclomática (CC), dead code y violaciones estructurales como Middle Man.
+* SourceMeter/ RefactorIT herramientas fundamentales para entender muchas detecciones realizadas que hemos usado como base conceptual.
 
-SoruceMeter / RefactorIT ha sido un componente conceptual aprendido en la práctica anterior que ha servido de base para entender muchas detecciones.
-
+**3/4.	Técnicas de detección e instrumentación utilizada.**
 En cuanto a las técnicas de detección, hemos aplicado un enfoque combinado:
 
-* Detección directa con Incode (Smells)
-* Análisis estático basado en reglas con el plugin PMD de Eclipse
-* Análisis indirecto basado en métricas y umbrales.
-* Inspección manual.
+* Incode para la detección directa de Smells.
+* PMD para análisis estático basado en reglas con el plugin PMD de Eclipse
+* SourceMeter para obtener métricas que apoyaron la identificación de defectos complejos.
+* Inspección manual para validar resultados, filtrar falsos positivos y evaluar la severidad de los defectos.
 
-Se ha evidenciado en la realización de dicha práctica lo importante que es la subjetividad en la detección de defectos.
-Las herramientas utilizadas, pueden generar lo que se conoce como "falsos positivos" en el caso de la clase ContextVariablesNames que salía marcada en InCode pero que no se ha reflejado en el resultado una vez llevada a cabo la revisión manual por lo que fue descartada.
+A pesar de que las herramientas automatizadas ayudan en el análisis, la revisión manual sigue siendo esencial para una evaluación precisa de la calidad del diseño del software.
 
-Las revisiones manuales realizadas han sido fundamental para el filtrado tanto de falsos positivos como para evaluar la relevancia y severidad de los defectos encontrados en el contexto del trabajo así como para identificar falsos negativos que no son detectados por la herrameitnas.
+Las herramientas automatizadas como InCode y PMD son valiosas para identificar defectos y proporcionar análisis eficientes, pero la revisión manual sigue siendo esencial para garantizar una evaluación precisa de la calidad del diseño del software. Durante la práctica, hemos evidenciado que la subjetividad juega un papel importante en la detección de defectos, ya que las herramientas pueden generar falsos positivos y falsos negativos.
 
-En definitiva, aunque las herramientas nos facilitan la labor de análisis, la evaluación manual de los resultados obtenidos sigue siendo esencial para llevar a cabo una correcta y precisa evaluación de la calidad del diseño del software
+Un claro ejemplo ha sido la clase ContextVariablesNames, que fue marcada como defectuosa por InCode, pero fue descartada tras la revisión manual. Las revisiones manuales no solo ayudaron a filtrar falsos positivos, sino que también fueron fundamentales para evaluar la relevancia y severidad de los defectos en el contexto del proyecto.
 
-## Conclusión de general convergencia
-
-Analizar los datos en común 
+En definitiva, las herramientas automatizadas son de una gran ayuda para el análisis de código, pero para obtener una evaluación precisa, es fundamental contar con una revisión manual que valide los resultados obtenidos.
