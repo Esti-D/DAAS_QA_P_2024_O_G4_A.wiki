@@ -1,12 +1,12 @@
- ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
-detección puede identificar falsos positivos en las entidades de código?
-• ¿Ayudan las métricas a localizar defectos de código?
-• ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo
-de los obtenidos después de realizar la práctica.
-• Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad
-relaciona con la detección de defectos de código?
-• Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
-con la detección de defectos de código?
+<h1> ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
+detección puede identificar falsos positivos en las entidades de código?</h1>
+<p>• ¿Ayudan las métricas a localizar defectos de código?</p>
+<p>• ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo
+de los obtenidos después de realizar la práctica.</p>
+<p>• Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad
+relaciona con la detección de defectos de código?</p>
+<p>• Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
+con la detección de defectos de código?</p>
 ## Conclusiones aplicaciones de identificación de defectos del grupo 4
 
 Nuestra experiencia en la detección de defectos de diseño en el proyecto utilizado "BroadleafCommerce", nos ha permitido extraer varias conclusiones que consideramos clave en relación con los resultados obtenidos en la evaluación, herramientas utilizadas, técnicas empleadas y la subjetividad inherente en todo el proceso.
