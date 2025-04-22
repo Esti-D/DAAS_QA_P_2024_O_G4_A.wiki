@@ -20,7 +20,6 @@
 * [Objetivos y requisitos](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/PG04_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/PG04_Enunciado)
 * Resultados obtenidos por los estudiantes
-    * [Descripción de componentes](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/PG04_Componentes)
     * [Entidades con defectos](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/PG04_Entidades-con-defecto)
      * [Conclusiones](https://github.com/Esti-D/DAAS_QA_P_2024_O_G4_A/wiki/PG_C04_Conclusiones)
 
