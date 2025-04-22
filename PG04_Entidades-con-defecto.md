@@ -87,11 +87,11 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 **Defectos entre clases – Herencia**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|Legado rechazado (Refused Bequest)| Clase | PropertyConfigurer  | [31-33](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/config/PropertyConfigurer.java) | Se hace override pero sin cambios en el comportamiento, añade complejidad innecesaria | PMD |
+|              C1                  |  C2   |              C3              |    C4   |                C5               |    C6   |
+|----------------------------------|-------|------------------------------|---------|---------------------------------|---------|
+|Legado rechazado (Refused Bequest)| Clase | PropertyConfigurer           | [31-33](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/config/PropertyConfigurer.java) | Se hace override pero sin cambios en el comportamiento, añade complejidad innecesaria | PMD |
 | Lazy Class (Abstract Class Without Any methods) | Clase | AbstractSupportLoggerAdapter | [23-41](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/logging/AbstractSupportLoggerAdapter.java) | La clase es abstracta pero no tiene métodos, por lo tanto se podría convertir en clase concreta sin provocar cambios | PMD |
-| Lazy Class (Abstract Class Without Any methods) | Clase | OptionalEnterpriseSiteMapConfigurationSiteMapGeneratorConfigurationTemplate | [42-51](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/sitemap/domain/weave/OptionalEnterpriseSiteMapConfigurationSiteMapGeneratorConfigurationTemplate.java) | La clase es abstracta pero no tiene métodos, por lo tanto se podría convertir en clase concreta sin provocar cambios | PMD |
+| Lazy Class (Abstract Class Without Any methods) | Clase | OptionalEnterpriseSiteMapConfiguration _SiteMapGeneratorConfigurationTemplate| [42-51](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/sitemap/domain/weave/OptionalEnterpriseSiteMapConfigurationSiteMapGeneratorConfigurationTemplate.java) | La clase es abstracta pero no tiene métodos, por lo tanto se podría convertir en clase concreta sin provocar cambios | PMD |
 | Intimidad inapropiada (Inappropriate Intimacy) | Clase | MultiTenantCopier | [248-249](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/copy/MultiTenantCopier.java) | Se accede directamente a los métodos internos de otro objeto repetidamente (Rompe la Law of Demeter) | PMD |
 | Lazy Class | Clase | Holder | [389-400](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/util/StreamingTransactionCapableUtil.java) | La clase no contiene suficiente funcionalidad | PMD + manual |
 | Lazy Class | Clase | TransactionContainer | [243-266](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/util/tenant/IdentityExecutionUtils.java) | La clase no contiene suficiente funcionalidad | PMD + manual |
@@ -133,10 +133,8 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 |                         |          |             |          |                         |                    |
 
 
-
 ### Métodos con defectos
 
-### Métodos con defectos
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
