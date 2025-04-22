@@ -26,7 +26,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |   C2    |                C3                 |    C4    |          C5             |    C6    |
 |------------|---------|-----------------------------------|----------|-------------------------|----------|
-| Large Class  |  clase  | TranslationServiceImpl            | [52-594](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/TranslationServiceImpl.java) | NLOC - WMC              |  inCode  |
+| Large Class  |  clase  | TranslationServiceImpl            | [52-594](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/TranslationServiceImpl.java) | NLOC - WMC - NOA - LCOM - CBO - VG    |  inCode  |
 | Large Class  |  clase  | DirectCopyClassTransformer        | [75-1033](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/jpa/copy/DirectCopyClassTransformer.java) | NLOC - WMC              |  inCode  |
 | Large Class  |  clase  | SparseTranslationOverrideStrategy | [87-359](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/SparseTranslationOverrideStrategy.java) | NLOC - WMC              |  inCode  |
 | Large Class  |  clase  | TransactionLifecycleMonitor       | [137-545](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/persistence/transaction/TransactionLifecycleMonitor.java) | LCOM - CBO - NLOC - WMC - VG - NOA  |  inCode  |
