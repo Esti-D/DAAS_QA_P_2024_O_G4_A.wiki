@@ -136,11 +136,14 @@ Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15)
 
 ### Métodos con defectos
 
+### Métodos con defectos
+
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
+| Data Clumps| Método    |  buildPredicate | [96-98](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/admin/broadleaf-admin-module/src/main/java/org/broadleafcommerce/admin/server/service/handler/ISOCountryPersistenceHandler.java#L106-L115)         |    Long Parameter List                     |  InCode                |
+|Data Clumps| Método     | TargetItemRulesValidator#validate  |  [40-54](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/admin/broadleaf-admin-module/src/main/java/org/broadleafcommerce/admin/server/service/persistence/validation/TargetItemRulesValidator.java#L40-L54)   |  Long Parameter List /Similar firm in other methdos               |  InCode                |
+|     Data Clumps       |   Método        |   saveEntity          |   [113-117](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/admin/broadleaf-contentmanagement-module/src/main/java/org/broadleafcommerce/cms/admin/web/controller/AdminPageController.java#L113-L117)      | Long Parameter List                        |     InCode               |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+
