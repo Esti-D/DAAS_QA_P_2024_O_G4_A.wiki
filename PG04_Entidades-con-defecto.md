@@ -39,9 +39,9 @@ Nota:(NLOC > 200; NOM > 10; NOA > 5)
 
 |           C1           |   C2   |                 C3                   |   C4   |     C5        |   C6   |
 |------------------------|--------|--------------------------------------|--------|---------------|--------|
-| Speculative Generality | Clase  | BroadleafResourceResolverOrder       | [35-51](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/resource/resolver/BroadleafResourceResolverOrder.java) | SIX DIT  | inCode |
+| Speculative Generality | Clase  | BroadleafResourceResolverOrder       | [35-51](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/resource/resolver/BroadleafResourceResolverOrder.java) | SIX DIT  | PMD |
 | Large Class              | Clase  | MergeManager                         | [50-150](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/context/merge/MergeManager.java) | NLOC NOM      | PMD    |
-| Speculative Generality | Clase  | NullHandler                          | 20-45  | SIX DIT      | manual |
+| Speculative Generality | Clase  | PaymentGatewayAbstractController     | 20-45  | SIX DIT       | PMD |
 | Unnecessary Abstration | Clase  | ProductExtensionHander               | 30-80  | NLOC NOM      | PMD    |
 | Overengineering        | Clase  | AbstractBroadleafwebRequestProcessor | [40-120](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/AbstractBroadleafWebRequestProcessor.java) | NLOC NOM      | manual |
 | Speculative Generality | Clase  | FileServiceExtensionHardler          | 20-70  | SIX DIT      | PMD    |
