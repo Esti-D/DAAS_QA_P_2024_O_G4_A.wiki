@@ -44,7 +44,7 @@ Nota:(NLOC > 200; NOM > 10; NOA > 5)
 | Speculative Generality | Clase  | PaymentGatewayAbstractController     | [20 - 298](common/src/main/java/org/broadleafcommerce/common/web/payment/controller/PaymentGatewayAbstractController.java) | SIX DIT       | PMD |
 | Unnecessary Abstration | Clase  | ProductExtensionHander               | 30-80  | NLOC NOM      | PMD    |
 | Overengineering        | Clase  | AbstractBroadleafwebRequestProcessor | [40-120](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/web/AbstractBroadleafWebRequestProcessor.java) | NLOC NOM      | manual |
-| Speculative Generality | Clase  | FileServiceExtensionHardler          | 20-70  | SIX DIT      | PMD    |
+| Speculative Generality | Clase  | AbstractMergeBeanPostProcessor          | [77 - 505](common/src/main/java/org/broadleafcommerce/common/extensibility/context/merge/AbstractMergeBeanPostProcessor.java)  | SIX DIT      | PMD  |
 
 
 (SIX Elevado; DIT Bajo)
