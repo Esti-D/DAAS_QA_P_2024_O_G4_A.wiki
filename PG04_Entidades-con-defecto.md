@@ -26,14 +26,14 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |   C2    |                C3                 |    C4    |          C5             |    C6    |
 |------------|---------|-----------------------------------|----------|-------------------------|----------|
-| Large Class  |  clase  | TranslationServiceImpl            | [52-594](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/TranslationServiceImpl.java) | NLOC - WMC - NOA - LCOM - CBO - VG    |  inCode  |
-| Large Class  |  clase  | DirectCopyClassTransformer        | [75-1033](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/jpa/copy/DirectCopyClassTransformer.java) | NLOC - WMC - LCOM - NOA - NOM  |  inCode  |
-| Large Class  |  clase  | SparseTranslationOverrideStrategy | [87-359](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/SparseTranslationOverrideStrategy.java) | NLOC - WMC             |  inCode  |
-| Large Class  |  clase  | TransactionLifecycleMonitor       | [137-545](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/persistence/transaction/TransactionLifecycleMonitor.java) | LCOM - CBO - NLOC - WMC - VG - NOA  |  inCode  |
-| Large Class  |  clase  | MultiTenantCopyContext            | [44-388](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/copy/MultiTenantCopyContext.java) | NLOC - WMC - NOM        |  inCode  |
-| Large Class  |  clase  | TranslationDaoImpl                | [51-345](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/dao/TranslationDaoImpl.java) | NLOC - WMC              |  inCode  |
+| Large Class  |  clase  | TranslationServiceImpl            | [52-594](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/TranslationServiceImpl.java) | NLOC - NOA - NOM    |  inCode  |
+| Large Class  |  clase  | DirectCopyClassTransformer        | [75-1033](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/extensibility/jpa/copy/DirectCopyClassTransformer.java) | NLOC - NOA - NOM  |  inCode  |
+| Large Class  |  clase  | SparseTranslationOverrideStrategy | [87-359](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/service/SparseTranslationOverrideStrategy.java) | NLOC - NOA - NOM  |  inCode  |
+| Large Class  |  clase  | TransactionLifecycleMonitor       | [137-545](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/persistence/transaction/TransactionLifecycleMonitor.java) | NLOC - NOA - NOM  |  inCode  |
+| Large Class  |  clase  | MultiTenantCopyContext            | [44-388](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/copy/MultiTenantCopyContext.java) | NLOC - NOA - NOM   |  inCode  |
+| Large Class  |  clase  | TranslationDaoImpl                | [51-345](https://github.com/BroadleafCommerce/BroadleafCommerce/blob/develop-7.0.x/common/src/main/java/org/broadleafcommerce/common/i18n/dao/TranslationDaoImpl.java) | NLOC - NOA - NOM   |  inCode  |
 
-Nota:(NLOC > 200; WMC > 40; LCOM = 1 ; NOM > 15-20; NOA >10-15) 
+Nota:(NLOC > 200; NOM > 10; NOA > 5) 
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
